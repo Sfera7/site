@@ -28,6 +28,8 @@ export type Brand = {
   logo: string;
   accent: string;
   accounts: SocialAccount[];
+  /** ID de um vídeo público do canal, usado no embed do YouTube. */
+  featuredVideoId?: string;
   isCore?: boolean;
 };
 
@@ -85,6 +87,7 @@ export const brands: Brand[] = [
     themes: ["Stand-up Comedy", "Cortes de Humor", "Comediantes", "Resenhas e Improviso"],
     logo: "/assets/logos/webp/sfera-comica.webp",
     accent: "#f472b6",
+    featuredVideoId: "wGxDE4mRy_w",
     accounts: [
       {
         platform: "youtube",
@@ -193,6 +196,7 @@ export const brands: Brand[] = [
     themes: ["Gameplay", "Cortes de Lives", "Dicas de Jogos", "Bastidores Gamer"],
     logo: "/assets/logos/webp/sfera-ludica.webp",
     accent: "#a3e635",
+    featuredVideoId: "sILVk7657wY",
     accounts: [
       {
         platform: "youtube",
@@ -233,6 +237,7 @@ export const brands: Brand[] = [
     ],
     logo: "/assets/logos/webp/sfera-macro.webp",
     accent: "#60a5fa",
+    featuredVideoId: "DcsnGH15c6w",
     accounts: [
       {
         platform: "youtube",
@@ -272,6 +277,7 @@ export const brands: Brand[] = [
     ],
     logo: "/assets/logos/webp/sfera-notturna.webp",
     accent: "#c084fc",
+    featuredVideoId: "f7uH65XJ1p8",
     accounts: [
       {
         platform: "youtube",

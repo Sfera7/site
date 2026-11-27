@@ -28,7 +28,72 @@ export function ChannelMatrix() {
           </p>
         </div>
 
-        <div className="glass-panel overflow-x-auto">
+        <div className="glass-panel divide-y divide-white/[0.06] md:hidden">
+          {brands.map((brand) => (
+            <div key={brand.slug} className="p-4">
+              <a href="#ecosistema" className="flex items-center gap-3">
+                <BrandLogo brand={brand} className="h-9 w-9 shrink-0" />
+                <span className="min-w-0">
+                  <span className="block text-sm font-semibold text-zinc-100">
+                    {brand.name}
+                  </span>
+                  <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
+                    {brand.category}
+                  </span>
+                </span>
+              </a>
+
+              <div className="mt-3 grid grid-cols-2 gap-2">
+                {PLATFORMS.map((plataforma) => {
+                  const conta = accountFor(brand, plataforma.id);
+
+                  if (!conta) {
+                    return (
+                      <div
+                        key={plataforma.id}
+                        className="flex items-center gap-2 border border-white/[0.06] px-2.5 py-2"
+                      >
+                        <Minus size={12} className="text-zinc-700" />
+                        <span className="truncate font-mono text-[9px] uppercase tracking-widest text-zinc-700">
+                          sem {plataforma.label}
+                        </span>
+                      </div>
+                    );
+                  }
+
+                  return (
+                    <a
+                      key={plataforma.id}
+                      href={conta.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${brand.name} no ${plataforma.label}: ${conta.handle}`}
+                      className="group/cell flex min-w-0 items-center gap-2 border border-white/10 bg-black/25 px-2.5 py-2 transition-colors hover:border-violet-400/40"
+                    >
+                      <span style={{ color: plataforma.color }}>
+                        <PlatformIcon platform={plataforma.id} size={14} />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-mono text-[9px] uppercase tracking-[0.12em] text-zinc-500">
+                          {plataforma.label}
+                        </span>
+                        <span className="block truncate font-mono text-[10px] text-zinc-200">
+                          {conta.handle}
+                        </span>
+                      </span>
+                      <MoveUpRight
+                        size={11}
+                        className="shrink-0 text-zinc-600 transition-colors group-hover/cell:text-violet-300"
+                      />
+                    </a>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="glass-panel hidden overflow-x-auto md:block">
           <table className="w-full min-w-[760px] border-collapse text-left">
             <thead>
               <tr className="border-b border-white/10">

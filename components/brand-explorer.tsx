@@ -4,14 +4,13 @@ import { useState, type CSSProperties } from "react";
 import { ArrowUpRight, ChevronRight, CircleDot } from "lucide-react";
 import { BrandLogo } from "@/components/brand-logo";
 import { PlatformIcon } from "@/components/platform-icon";
-import { SocialWidget } from "@/components/social-widget";
+import { VideoWidget } from "@/components/video-widget";
 import { cn } from "@/lib/cn";
 import { brands, PLATFORMS } from "@/lib/ecosystem";
 
 export function BrandExplorer() {
   const [slugAtivo, setSlugAtivo] = useState(brands[0].slug);
   const marca = brands.find((brand) => brand.slug === slugAtivo) ?? brands[0];
-  const contaX = marca.accounts.find((account) => account.platform === "x");
 
   return (
     <section id="ecosistema" className="relative scroll-mt-20 py-24 sm:py-32">
@@ -152,11 +151,9 @@ export function BrandExplorer() {
                 ))}
               </div>
 
-              {contaX && (
-                <div className="mt-9">
-                  <SocialWidget handle={contaX.handle.replace(/^@/, "")} />
-                </div>
-              )}
+              <div className="mt-9">
+                <VideoWidget brand={marca} />
+              </div>
             </div>
           </div>
         </div>

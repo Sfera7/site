@@ -38,7 +38,7 @@ components/
 ├── marquee-band.tsx     ← faixa animada com as marcas
 ├── manifesto.tsx        ← posicionamento e pilares
 ├── brand-explorer.tsx   ← seletor interativo das 8 marcas
-├── social-widget.tsx    ← widget de feed do X (carregado sob demanda)
+├── video-widget.tsx     ← embed de vídeo do YouTube (quando houver)
 ├── channel-matrix.tsx   ← matriz marca × plataforma
 ├── site-header.tsx / site-footer.tsx
 ├── brand-logo.tsx / platform-icon.tsx
@@ -58,13 +58,15 @@ métricas do hero e a matriz de canais são recalculadas automaticamente.
 
 ### Embeds / widgets
 
-- **X**: o feed da marca selecionada é embutido via `platform.twitter.com/widgets.js`,
-  carregado apenas quando o painel é aberto. Há link de fallback se o widget
-  for bloqueado pelo navegador.
-- **TikTok / Instagram / YouTube**: não há embed genérico por perfil sem um ID
-  de vídeo/post ou token. Para adicionar, inclua um campo opcional em
-  `Brand` com a URL do vídeo/post e renderize o embed oficial correspondente
-  em `brand-explorer.tsx`. Os links diretos de cada perfil já estão na matriz.
+- **YouTube**: `featuredVideoId` em `lib/ecosystem.ts` embute o vídeo em destaque
+  da marca via `youtube-nocookie.com` (lazy loading). Se o canal ainda não tiver
+  vídeo público, o painel mostra um fallback com link para o canal.
+- **X**: o X descontinuou os embeds de timeline (o endpoint retorna 429), então
+  os perfis são exibidos como links diretos — não há mais widget quebrado.
+- **TikTok / Instagram**: o embed exige a URL de um post específico (ou token,
+  no caso do Instagram). Para adicionar, inclua um campo opcional em `Brand`
+  com a URL e renderize o embed oficial em `brand-explorer.tsx`. Os links dos
+  perfis já estão na matriz.
 
 ## GitHub Pages
 
