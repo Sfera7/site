@@ -11,7 +11,7 @@ export function SiteHeader() {
         <a href="#topo" className="flex items-center gap-3" aria-label="Sfera7 — início">
           <BrandLogo brand={core} className="h-9 w-9" />
           <span className="font-mono text-xs font-bold uppercase tracking-[0.24em] text-white">
-            Sfera7<span className="text-violet-400">{"//"}</span>Network
+            Sfera7
           </span>
         </a>
 
@@ -35,7 +35,7 @@ export function SiteHeader() {
           href="https://x.com/sferasette"
           target="_blank"
           rel="noopener noreferrer"
-          className="group flex items-center gap-2 rounded-full border border-violet-400/30 bg-violet-500/10 px-4 py-2 font-mono text-[11px] uppercase tracking-[0.14em] text-violet-200 transition-colors hover:bg-violet-500/20"
+          className="group flex items-center gap-1 rounded-full border border-violet-400/30 bg-violet-500/10 px-4 py-2 font-mono text-[10px] uppercase tracking-[0.14em] text-violet-200 transition-colors hover:bg-violet-500/20"
         >
           Seguir no X
           <ArrowUpRight size={14} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
