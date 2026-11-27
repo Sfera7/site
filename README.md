@@ -29,7 +29,8 @@ app/
 ├── globals.css          ← Tailwind + efeitos (grid, noise, marquee)
 public/
 ├── assets/cover.webp    ← capa usada no hero (versão otimizada)
-├── assets/cover.png     ← original + imagem do Open Graph
+├── assets/cover.png     ← original da capa
+├── assets/cover-share.png ← preview de compartilhamento (1200x630)
 ├── assets/logos/webp/   ← logos otimizados publicados (176 KB no total)
 └── .nojekyll
 assets-source/logos/     ← PNGs originais (fora do public, não publicados)
@@ -80,3 +81,10 @@ métricas do hero e a matriz de canais são recalculadas automaticamente.
 Ao fazer push na `main`, o workflow roda lint, typecheck, build e publica o
 conteúdo de `out/`. Se o GitHub tiver criado um workflow sugerido (Jekyll ou
 Static HTML) pela interface, remova-o para evitar dois deploys concorrentes.
+
+### Preview ao compartilhar
+
+O preview usa `cover-share.png` (1200×630). WhatsApp e Telegram cacheiam o
+preview por URL: se aparecer um preview antigo/sem imagem após publicar,
+compartilhe uma vez com `?v=2` no fim da URL ou force uma nova leitura no
+Facebook Sharing Debugger (“Scrape Again”).

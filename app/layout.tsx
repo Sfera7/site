@@ -25,16 +25,23 @@ export const metadata = {
       "Economia, tecnologia, cultura, jogos e comportamento humano se cruzam. Conheça as 8 marcas do ecossistema Sfera.",
     images: [
       {
-        url: "assets/cover.png",
-        width: 1983,
-        height: 793,
+        url: "assets/cover-share.png",
+        secureUrl: "assets/cover-share.png",
+        type: "image/png",
+        width: 1200,
+        height: 630,
         alt: "Capa do ecossistema Sfera7",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["assets/cover.png"],
+    images: [
+      {
+        url: "assets/cover-share.png",
+        alt: "Capa do ecossistema Sfera7",
+      },
+    ],
   },
   robots: {
     index: true,
