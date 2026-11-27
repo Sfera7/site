@@ -1,0 +1,348 @@
+/**
+ * Fonte única de verdade do ecossistema Sfera7.
+ * Para adicionar/trocar uma conta, edite apenas `accounts` da marca correspondente.
+ */
+
+export const PLATFORMS = [
+  { id: "youtube", label: "YouTube", short: "YT", color: "#ff4d4d" },
+  { id: "instagram", label: "Instagram", short: "IG", color: "#e1306c" },
+  { id: "tiktok", label: "TikTok", short: "TT", color: "#25f4ee" },
+  { id: "x", label: "X", short: "X", color: "#e7e9ea" },
+] as const;
+
+export type PlatformId = (typeof PLATFORMS)[number]["id"];
+
+export type SocialAccount = {
+  platform: PlatformId;
+  handle: string;
+  href: string;
+};
+
+export type Brand = {
+  slug: string;
+  name: string;
+  category: string;
+  tagline: string;
+  description: string;
+  themes: string[];
+  logo: string;
+  accent: string;
+  accounts: SocialAccount[];
+  isCore?: boolean;
+};
+
+export const brands: Brand[] = [
+  {
+    slug: "sfera7",
+    name: "Sfera7",
+    category: "Núcleo da rede",
+    tagline:
+      "Onde economia, tecnologia, cultura, jogos e comportamento humano se cruzam.",
+    description:
+      "O Sfera7 é o ponto de encontro de todo o ecossistema Sfera. Aqui conectamos os pontos entre economia, tecnologia, cinema, jogos, música, humor e utilidade prática para revelar como essas áreas se influenciam e moldam o mundo moderno. Mais do que assuntos isolados, entregamos visão panorâmica, ensaios em vídeo, tendências e análises interdisciplinares para quem gosta de enxergar além da superfície. O núcleo central do ecossistema Sfera.",
+    themes: [
+      "Economia",
+      "Tecnologia",
+      "Cultura",
+      "Jogos",
+      "Comportamento",
+      "Visão panorâmica",
+    ],
+    logo: "/assets/logos/webp/sfera-7.webp",
+    accent: "#a78bfa",
+    isCore: true,
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@sferasette",
+        href: "https://youtube.com/@sferasette",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferasette",
+        href: "https://instagram.com/sferasette",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferasette",
+        href: "https://www.tiktok.com/@sferasette",
+      },
+      {
+        platform: "x",
+        handle: "@sferasette",
+        href: "https://x.com/sferasette",
+      },
+    ],
+  },
+  {
+    slug: "sfera-comica",
+    name: "Sfera Comica",
+    category: "Humor",
+    tagline:
+      "Os melhores momentos do humor nacional. Cortes de stand-up, histórias impagáveis e as resenhas mais engraçadas dos maiores comediantes.",
+    description:
+      "O Sfera Comica reúne a nata do humor em cortes rápidos e envolventes. Trechos de stand-up, histórias de bastidores, improvisos e as melhores interações de comediantes em podcasts e palcos. O seu ponto de parada obrigatório para dar boas risadas.",
+    themes: ["Stand-up Comedy", "Cortes de Humor", "Comediantes", "Resenhas e Improviso"],
+    logo: "/assets/logos/webp/sfera-comica.webp",
+    accent: "#f472b6",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaComica",
+        href: "https://www.youtube.com/@SferaComica",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferacomica",
+        href: "https://www.instagram.com/sferacomica",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferacomica",
+        href: "https://www.tiktok.com/@sferacomica",
+      },
+      {
+        platform: "x",
+        handle: "@SferaComica",
+        href: "https://x.com/SferaComica",
+      },
+    ],
+  },
+  {
+    slug: "sfera-epica",
+    name: "Sfera Epica",
+    category: "Cinema & séries",
+    tagline:
+      "Cinema, séries, grandes sagas e os bastidores que marcam a história das telas. Cenas icônicas, detalhes ocultos e narrativa cinematográfica.",
+    description:
+      "O Sfera Epica mergulha no universo do cinema e das grandes séries. Bastidores de gravação, análises de cenas memoráveis, detalhes de roteiro, entrevistas de elenco e os momentos mais marcantes das maiores franquias das telas.",
+    themes: ["Cinema", "Séries", "Bastidores", "Grandes Sagas", "Cultura"],
+    logo: "/assets/logos/webp/sfera-epica.webp",
+    accent: "#fbbf24",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaEpica",
+        href: "https://youtube.com/@SferaEpica",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferaepica",
+        href: "https://instagram.com/sferaepica",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferaepica",
+        href: "https://tiktok.com/@sferaepica",
+      },
+      {
+        platform: "x",
+        handle: "@sferaepica",
+        href: "https://x.com/sferaepica",
+      },
+    ],
+  },
+  {
+    slug: "sfera-logica",
+    name: "Sfera Logica",
+    category: "Tecnologia",
+    tagline:
+      "Programação, desenvolvimento front-end, inteligência artificial e cultura dev. Cortes e insights diretos para quem constrói o futuro digital.",
+    description:
+      "O Sfera Logica traduz a complexidade da tecnologia em conteúdo direto, prático e relevante. Aqui você acompanha cortes sobre programação, desenvolvimento web e front-end, inteligência artificial, carreira tech e ferramentas que aceleram o dia a dia de quem cria software.",
+    themes: [
+      "Programação",
+      "Front-end & Web",
+      "Inteligência Artificial",
+      "Carreira Dev",
+      "Tecnologia",
+    ],
+    logo: "/assets/logos/webp/sfera-logica.webp",
+    accent: "#22d3ee",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaLogica",
+        href: "https://youtube.com/@SferaLogica",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferalogica",
+        href: "https://instagram.com/sferalogica",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferalogica",
+        href: "https://tiktok.com/@sferalogica",
+      },
+      {
+        platform: "x",
+        handle: "@sferalogica",
+        href: "https://x.com/sferalogica",
+      },
+    ],
+  },
+  {
+    slug: "sfera-ludica",
+    name: "Sfera Ludica",
+    category: "Games",
+    tagline:
+      "O universo gamer em alta voltagem. Os melhores cortes de gameplay, dicas estratégicas e os momentos mais épicos das livestreams.",
+    description:
+      "O Sfera Ludica reúne o que há de mais divertido, intenso e estratégico no mundo dos jogos. De momentos épicos em livestreams a dicas práticas de gameplay, cada vídeo é selecionado para entregar entretenimento direto ao ponto para quem vive a cultura gamer.",
+    themes: ["Gameplay", "Cortes de Lives", "Dicas de Jogos", "Bastidores Gamer"],
+    logo: "/assets/logos/webp/sfera-ludica.webp",
+    accent: "#a3e635",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaLudica",
+        href: "https://www.youtube.com/@SferaLudica",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferaludica",
+        href: "https://www.instagram.com/sferaludica",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferaludica",
+        href: "https://www.tiktok.com/@sferaludica",
+      },
+      {
+        platform: "x",
+        handle: "@SferaLudica",
+        href: "https://x.com/SferaLudica",
+      },
+    ],
+  },
+  {
+    slug: "sfera-macro",
+    name: "Sfera Macro",
+    category: "Economia & cenário",
+    tagline:
+      "Análise de cenário, economia, política e geopolítica sem ruído. Cortes e insights diretos para quem quer entender os movimentos que moldam o mercado e o mundo.",
+    description:
+      "O Sfera Macro filtra o excesso de informação para entregar clareza sobre economia, política, negócios e geopolítica. Aqui você encontra os melhores cortes, análises de cenário e debates essenciais para entender o que realmente movimenta o mercado e impacta o futuro.",
+    themes: [
+      "Economia",
+      "Política",
+      "Geopolítica",
+      "Mercado Financeiro",
+      "Visão de Cenário",
+    ],
+    logo: "/assets/logos/webp/sfera-macro.webp",
+    accent: "#60a5fa",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaMacro",
+        href: "https://www.youtube.com/@SferaMacro",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferamacro",
+        href: "https://instagram.com/sferamacro",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferamacro",
+        href: "https://tiktok.com/@sferamacro",
+      },
+      {
+        platform: "x",
+        handle: "@sferamacro",
+        href: "https://x.com/sferamacro",
+      },
+    ],
+  },
+  {
+    slug: "sfera-notturna",
+    name: "Sfera Notturna",
+    category: "Música",
+    tagline:
+      "Música, atmosfera e criação sonora. Remixes, composições originais e paisagens sonoras feitas para ouvir, sentir e imergir.",
+    description:
+      "O Sfera Notturna é um espaço dedicado à música como experiência. Produções autorais, remixes, processos de composição e sonoridades pensadas para acompanhar a noite, o foco ou a introspecção. Aperte o play e entre no clima.",
+    themes: [
+      "Composição Original",
+      "Remixes",
+      "Produção Musical",
+      "Atmosfera Sonora",
+    ],
+    logo: "/assets/logos/webp/sfera-notturna.webp",
+    accent: "#c084fc",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaNotturna",
+        href: "https://www.youtube.com/@SferaNotturna",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferanotturna",
+        href: "https://instagram.com/sferanotturna",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferanotturna",
+        href: "https://www.tiktok.com/@sferanotturna",
+      },
+      {
+        platform: "x",
+        handle: "@sferanotturna",
+        href: "https://x.com/sferanotturna",
+      },
+    ],
+  },
+  {
+    slug: "sfera-pratica",
+    name: "Sfera Pratica",
+    category: "Produtos & reviews",
+    tagline:
+      "Achados inteligentes, reviews sinceros e produtos que realmente facilitam o seu dia a dia. Curadoria prática antes de você comprar.",
+    description:
+      "O Sfera Pratica testa, filtra e seleciona os produtos mais úteis, criativos e com melhor custo-benefício do mercado. Reviews diretos, gadgets funcionais e soluções inteligentes para otimizar sua rotina, sua casa e seu setup sem gastar à toa.",
+    themes: [
+      "Achadinhos",
+      "Reviews e Testes",
+      "Gadgets Úteis",
+      "Compras Inteligentes",
+    ],
+    logo: "/assets/logos/webp/sfera-pratica.webp",
+    accent: "#34d399",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaPratica",
+        href: "https://youtube.com/@SferaPratica",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferapratica",
+        href: "https://instagram.com/sferapratica",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferapratica",
+        href: "https://www.tiktok.com/@sferapratica",
+      },
+      {
+        platform: "x",
+        handle: "@sferapratica",
+        href: "https://x.com/sferapratica",
+      },
+    ],
+  },
+];
+
+export const TOTAL_BRANDS = brands.length;
+export const TOTAL_ACCOUNTS = brands.reduce(
+  (total, brand) => total + brand.accounts.length,
+  0,
+);
+export const TOTAL_PLATFORMS = PLATFORMS.length;
+
+export function accountFor(brand: Brand, platform: PlatformId) {
+  return brand.accounts.find((account) => account.platform === platform);
+}

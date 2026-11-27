@@ -1,8 +1,9 @@
-# Sfera7 — site
+# Sfera7 — site do ecossistema
 
-Página única (estilo "link in bio") com todos os canais oficiais do Sfera7.
-Feita em Next.js com export estático e publicada no GitHub Pages, seguindo a
-mesma base de estrutura do projeto [Hoddzer](../hoddzer).
+Página única que apresenta o núcleo **Sfera7** e suas sete marcas, com foco em
+economia, tecnologia, cultura, jogos, música, humor e produtos. Publicada no
+GitHub Pages em `https://sfera7.github.io/site/`, seguindo a mesma base de
+estrutura do projeto [Hoddzer](../hoddzer).
 
 ## Rodando localmente
 
@@ -23,41 +24,57 @@ npm run typecheck  # tsc --noEmit
 
 ```
 app/
-├── page.tsx            ← página única
-├── layout.tsx          ← metadata (SEO) + tema
-└── globals.css         ← estilos base (Tailwind)
+├── page.tsx             ← composição da página única
+├── layout.tsx           ← metadata/SEO + Open Graph
+├── globals.css          ← Tailwind + efeitos (grid, noise, marquee)
+public/
+├── assets/cover.webp    ← capa usada no hero (versão otimizada)
+├── assets/cover.png     ← original + imagem do Open Graph
+├── assets/logos/webp/   ← logos otimizados publicados (176 KB no total)
+└── .nojekyll
+assets-source/logos/     ← PNGs originais (fora do public, não publicados)
 components/
-├── profile-header.tsx  ← avatar/nome/apresentação
-├── social-links.tsx    ← cards dos links + ícones
-└── theme-toggle.tsx    ← alternar tema claro/escuro
+├── hero.tsx             ← hero com capa, chamadas e métricas
+├── marquee-band.tsx     ← faixa animada com as marcas
+├── manifesto.tsx        ← posicionamento e pilares
+├── brand-explorer.tsx   ← seletor interativo das 8 marcas
+├── social-widget.tsx    ← widget de feed do X (carregado sob demanda)
+├── channel-matrix.tsx   ← matriz marca × plataforma
+├── site-header.tsx / site-footer.tsx
+├── brand-logo.tsx / platform-icon.tsx
 lib/
-├── site.ts             ← nome, tagline e URL base
-├── social-links.ts     ← EDITE AQUI: links, handles e ordem
-└── cn.ts               ← helper de classes
-public/favicon.svg
+├── ecosystem.ts         ← EDITE AQUI: marcas, descrições e contas
+├── site.ts              ← nome, URL base e helper de assets
+└── cn.ts                ← helper de classes
 .github/workflows/deploy.yml
 ```
 
-## Personalizando os links
+## Editando marcas e contas
 
-Edite `lib/social-links.ts`: cada item tem `label`, `handle`, `href`, `icon` e
-`color`. Os ícones disponíveis hoje são `instagram`, `youtube`, `tiktok`,
-`telegram`, `whatsapp` e `x` (mapeados para ícones do lucide-react em
-`components/social-links.tsx`). Se precisar de outra rede, adicione a chave em
-`SOCIAL_ICONS`, no mapa `ICONS` e no respectivo objeto da lista.
+Tudo está em `lib/ecosystem.ts`. Cada marca tem `name`, `category`, `tagline`,
+`description`, `themes`, `logo`, `accent` e `accounts`. As contas usam as
+plataformas `youtube`, `instagram`, `tiktok` e `x`. Ao alterar essa lista, as
+métricas do hero e a matriz de canais são recalculadas automaticamente.
 
-> Os links atuais são placeholders — substitua pelos perfis reais quando me
-> enviar os detalhes.
+### Embeds / widgets
+
+- **X**: o feed da marca selecionada é embutido via `platform.twitter.com/widgets.js`,
+  carregado apenas quando o painel é aberto. Há link de fallback se o widget
+  for bloqueado pelo navegador.
+- **TikTok / Instagram / YouTube**: não há embed genérico por perfil sem um ID
+  de vídeo/post ou token. Para adicionar, inclua um campo opcional em
+  `Brand` com a URL do vídeo/post e renderize o embed oficial correspondente
+  em `brand-explorer.tsx`. Os links diretos de cada perfil já estão na matriz.
 
 ## GitHub Pages
 
-O repositório é `Sfera7/site`, então a URL pública será
-`https://sfera7.github.io/site/`. O workflow define
-`NEXT_PUBLIC_BASE_PATH=/site` apenas no build de produção; no `next dev` o site
-responde em `/`. Se o caminho mudar, ajuste a variável no workflow e em
-`lib/site.ts` (`NEXT_PUBLIC_SITE_URL`).
+- URL: `https://sfera7.github.io/site/`
+- O workflow usa **GitHub Actions** (`configure-pages` + `upload-pages-artifact`
+  + `deploy-pages`), correspondente à opção “GitHub Actions” em Settings → Pages.
+- `NEXT_PUBLIC_BASE_PATH=/site` é definido apenas no build de produção; no
+  `next dev` o site responde em `/`. Se o caminho mudar, ajuste o workflow e
+  `lib/site.ts` (`NEXT_PUBLIC_SITE_URL`).
 
-Para publicar, basta fazer push na branch `main`: o workflow roda lint,
-typecheck, build e publica o conteúdo de `out/` na branch `gh-pages`.
-Certifique-se de que o GitHub Pages do repositório está configurado para
-usar a branch `gh-pages` (Settings → Pages → Deploy from a branch).
+Ao fazer push na `main`, o workflow roda lint, typecheck, build e publica o
+conteúdo de `out/`. Se o GitHub tiver criado um workflow sugerido (Jekyll ou
+Static HTML) pela interface, remova-o para evitar dois deploys concorrentes.

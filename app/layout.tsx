@@ -1,13 +1,14 @@
 import "./globals.css";
 import type { ReactNode } from "react";
-import { SITE_NAME, SITE_TAGLINE, urlAbsoluto } from "@/lib/site";
+import { TOTAL_ACCOUNTS, TOTAL_BRANDS } from "@/lib/ecosystem";
+import { SITE_NAME, urlAbsoluto } from "@/lib/site";
 
 export const metadata = {
   title: {
-    default: `${SITE_NAME} — Links`,
+    default: `${SITE_NAME} — O quadro completo`,
     template: `%s | ${SITE_NAME}`,
   },
-  description: `${SITE_TAGLINE}. Encontre todos os canais oficiais do ${SITE_NAME}.`,
+  description: `O Sfera7 é o núcleo de um ecossistema com ${TOTAL_BRANDS} marcas e ${TOTAL_ACCOUNTS} perfis no YouTube, Instagram, TikTok e X. Economia, tecnologia, cultura, jogos e comportamento em um só lugar.`,
   metadataBase: new URL(urlAbsoluto("/")),
   applicationName: SITE_NAME,
   // Caminho relativo: o Next resolve com o metadataBase e já inclui o basePath
@@ -19,11 +20,21 @@ export const metadata = {
     type: "website",
     siteName: SITE_NAME,
     locale: "pt_BR",
-    title: `${SITE_NAME} — Links`,
-    description: SITE_TAGLINE,
+    title: `${SITE_NAME} — O quadro completo`,
+    description:
+      "Economia, tecnologia, cultura, jogos e comportamento humano se cruzam. Conheça as 8 marcas do ecossistema Sfera.",
+    images: [
+      {
+        url: "assets/cover.png",
+        width: 1983,
+        height: 793,
+        alt: "Capa do ecossistema Sfera7",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: ["assets/cover.png"],
   },
   robots: {
     index: true,
@@ -31,24 +42,10 @@ export const metadata = {
   },
 };
 
-const THEME_SCRIPT = `
-(function(){
-  try{
-    var t=localStorage.getItem('theme');
-    if(t==='light'){document.documentElement.classList.remove('dark')}
-    else{document.documentElement.classList.add('dark')}
-  }catch(e){}
-})()`;
-
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="pt-BR" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
-      </head>
-      <body className="min-h-screen bg-zinc-50 text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
-        {children}
-      </body>
+    <html lang="pt-BR">
+      <body className="bg-[#05050a] text-white antialiased">{children}</body>
     </html>
   );
 }
