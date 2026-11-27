@@ -26,7 +26,7 @@ export const metadata = {
     images: [
       {
         url: "assets/cover-share.png",
-        secureUrl: "assets/cover-share.png",
+        secureUrl: urlAbsoluto("/assets/cover-share.png"),
         type: "image/png",
         width: 1200,
         height: 630,
