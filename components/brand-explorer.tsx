@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type CSSProperties } from "react";
-import { ArrowUpRight, ChevronRight, CircleDot } from "lucide-react";
+import { ArrowUpRight, ChevronRight, CircleDot, MoveRight } from "lucide-react";
 import { BrandLogo } from "@/components/brand-logo";
 import { PlatformIcon } from "@/components/platform-icon";
 import { VideoWidget } from "@/components/video-widget";
@@ -11,6 +11,7 @@ import { brands, PLATFORMS } from "@/lib/ecosystem";
 export function BrandExplorer() {
   const [slugAtivo, setSlugAtivo] = useState(brands[0].slug);
   const marca = brands.find((brand) => brand.slug === slugAtivo) ?? brands[0];
+  const indiceAtivo = brands.findIndex((brand) => brand.slug === marca.slug) + 1;
 
   return (
     <section id="ecosistema" className="relative scroll-mt-20 py-24 sm:py-32">
@@ -33,45 +34,57 @@ export function BrandExplorer() {
         </div>
 
         <div className="grid gap-5 lg:grid-cols-[320px_1fr]">
-          <div
-            role="tablist"
-            aria-label="Marcas do ecossistema"
-            className="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0"
-          >
-            {brands.map((brand) => {
-              const ativa = brand.slug === marca.slug;
-              return (
-                <button
-                  key={brand.slug}
-                  type="button"
-                  role="tab"
-                  aria-selected={ativa}
-                  aria-controls="painel-marca"
-                  onClick={() => setSlugAtivo(brand.slug)}
-                  className={cn(
-                    "group flex min-w-[220px] shrink-0 items-center gap-3 border px-4 py-3 text-left transition-all lg:min-w-0",
-                    ativa
-                      ? "border-violet-400/40 bg-white/[0.07] shadow-[inset_3px_0_0_0_var(--tab-accent)]"
-                      : "border-white/10 bg-white/[0.02] hover:border-white/20 hover:bg-white/[0.04]",
-                  )}
-                  style={{ "--tab-accent": brand.accent } as CSSProperties}
-                >
-                  <BrandLogo brand={brand} className="h-9 w-9 shrink-0" />
-                  <span className="min-w-0 flex-1">
-                    <span className={cn("block truncate text-sm font-semibold", ativa ? "text-white" : "text-zinc-300")}>
-                      {brand.name}
+          <div className="min-w-0">
+            <div className="mb-2 flex items-center justify-between gap-3 lg:hidden">
+              <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-400">
+                <MoveRight size={13} className="animate-nudge text-violet-300" />
+                Arraste para ver as demais marcas
+              </span>
+              <span className="font-mono text-[10px] tracking-[0.16em] text-violet-300">
+                {String(indiceAtivo).padStart(2, "0")}/{String(brands.length).padStart(2, "0")}
+              </span>
+            </div>
+
+            <div
+              role="tablist"
+              aria-label="Marcas do ecossistema"
+              className="flex w-full min-w-0 gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0"
+            >
+              {brands.map((brand) => {
+                const ativa = brand.slug === marca.slug;
+                return (
+                  <button
+                    key={brand.slug}
+                    type="button"
+                    role="tab"
+                    aria-selected={ativa}
+                    aria-controls="painel-marca"
+                    onClick={() => setSlugAtivo(brand.slug)}
+                    className={cn(
+                      "group flex min-w-[220px] shrink-0 items-center gap-3 border px-4 py-3 text-left transition-all lg:min-w-0",
+                      ativa
+                        ? "border-violet-400/40 bg-white/[0.07] shadow-[inset_3px_0_0_0_var(--tab-accent)]"
+                        : "border-white/10 bg-white/[0.02] hover:border-white/20 hover:bg-white/[0.04]",
+                    )}
+                    style={{ "--tab-accent": brand.accent } as CSSProperties}
+                  >
+                    <BrandLogo brand={brand} className="h-9 w-9 shrink-0" />
+                    <span className="min-w-0 flex-1">
+                      <span className={cn("block truncate text-sm font-semibold", ativa ? "text-white" : "text-zinc-300")}>
+                        {brand.name}
+                      </span>
+                      <span className="block truncate font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
+                        {brand.category}
+                      </span>
                     </span>
-                    <span className="block truncate font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
-                      {brand.category}
-                    </span>
-                  </span>
-                  <ChevronRight
-                    size={15}
-                    className={cn("shrink-0 transition-transform", ativa ? "translate-x-0.5 text-violet-300" : "text-zinc-600 group-hover:translate-x-0.5")}
-                  />
-                </button>
-              );
-            })}
+                    <ChevronRight
+                      size={15}
+                      className={cn("shrink-0 transition-transform", ativa ? "translate-x-0.5 text-violet-300" : "text-zinc-600 group-hover:translate-x-0.5")}
+                    />
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           <div
@@ -79,7 +92,7 @@ export function BrandExplorer() {
             role="tabpanel"
             key={marca.slug}
             style={{ "--accent": marca.accent } as CSSProperties}
-            className="glass-panel card-cut relative overflow-hidden p-6 sm:p-9"
+            className="glass-panel card-cut relative min-w-0 overflow-hidden p-6 sm:p-9"
           >
             <div
               aria-hidden

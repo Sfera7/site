@@ -56,7 +56,7 @@ export const brands: Brand[] = [
     accounts: [
       {
         platform: "youtube",
-        handle: "@sferasette",
+        handle: "@SferaSette",
         href: "https://youtube.com/@sferasette",
       },
       {
@@ -106,7 +106,7 @@ export const brands: Brand[] = [
       },
       {
         platform: "x",
-        handle: "@SferaComica",
+        handle: "@sferacomica",
         href: "https://x.com/SferaComica",
       },
     ],
@@ -215,7 +215,7 @@ export const brands: Brand[] = [
       },
       {
         platform: "x",
-        handle: "@SferaLudica",
+        handle: "@sferaludica",
         href: "https://x.com/SferaLudica",
       },
     ],
