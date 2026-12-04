@@ -291,6 +291,40 @@ export const brands: Brand[] = [
     ],
   },
   {
+    slug: "sfera-nitida",
+    name: "Sfera Nitida",
+    category: "Saúde & Bem-estar",
+    tagline:
+      "Psicologia, neurociência, hábitos e comportamento humano. Reflexões e ciência prática para fortalecer a mente, o corpo e viver com mais clareza.",
+    description:
+      "O Sfera Nitida é dedicado ao que há de mais essencial: o funcionamento da mente e do corpo humano. Aqui reunimos psicologia prática, neurociência, filosofia aplicada, hábitos e saúde baseada em ciência para ajudar você a desenvolver foco, equilíbrio emocional e longevidade. Conteúdo direto, profundo e sem ruído para evoluir por dentro e por fora.",
+    themes: ["Psicologia e Comportamento", "Neurociência e Foco", "Hábitos e Longevidade", "Desenvolvimento Mental"],
+    logo: "/assets/logos/webp/sfera-nitida.webp",
+    accent: "#FFF",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaNitida",
+        href: "https://www.youtube.com/@SferaNitida",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferanitida",
+        href: "https://www.instagram.com/sferanitida",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferanitida",
+        href: "https://www.tiktok.com/@sferanitida",
+      },
+      {
+        platform: "x",
+        handle: "@sferanitida",
+        href: "https://x.com/SferaNitida",
+      },
+    ],
+  },
+  {
     slug: "sfera-notturna",
     name: "Sfera Notturna",
     category: "Música",
@@ -366,40 +400,6 @@ export const brands: Brand[] = [
         platform: "x",
         handle: "@sferapratica",
         href: "https://x.com/sferapratica",
-      },
-    ],
-  },
-  {
-    slug: "sfera-vitale",
-    name: "Sfera Vitale",
-    category: "Saúde & Bem-estar",
-    tagline:
-      "Psicologia, neurociência, hábitos e comportamento humano. Reflexões e ciência prática para fortalecer a mente, o corpo e viver com mais clareza.",
-    description:
-      "O Sfera Vitale é dedicado ao que há de mais essencial: o funcionamento da mente e do corpo humano. Aqui reunimos psicologia prática, neurociência, filosofia aplicada, hábitos e saúde baseada em ciência para ajudar você a desenvolver foco, equilíbrio emocional e longevidade. Conteúdo direto, profundo e sem ruído para evoluir por dentro e por fora.",
-    themes: ["Psicologia e Comportamento", "Neurociência e Foco", "Hábitos e Longevidade", "Desenvolvimento Mental"],
-    logo: "/assets/logos/webp/sfera-vitale.webp",
-    accent: "#FFF",
-    accounts: [
-      {
-        platform: "youtube",
-        handle: "@SferaVitale",
-        href: "https://www.youtube.com/@SferaVitale",
-      },
-      {
-        platform: "instagram",
-        handle: "@sferavitale",
-        href: "https://www.instagram.com/sferavitale",
-      },
-      {
-        platform: "tiktok",
-        handle: "@sferavitale",
-        href: "https://www.tiktok.com/@sferavitale",
-      },
-      {
-        platform: "x",
-        handle: "@sferavitale",
-        href: "https://x.com/SferaVitale",
       },
     ],
   },
