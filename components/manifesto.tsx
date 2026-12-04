@@ -17,7 +17,7 @@ const PILLARS = [
     icon: Activity,
     number: "03",
     title: "Rede integrada",
-    text: "Oito marcas especialistas, uma narrativa central e presença nas quatro plataformas que movem a cultura.",
+    text: "Dez marcas especialistas, uma narrativa central e presença nas quatro plataformas que movem a cultura.",
   },
 ];
 

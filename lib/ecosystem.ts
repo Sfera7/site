@@ -77,6 +77,40 @@ export const brands: Brand[] = [
     ],
   },
   {
+    slug: "sfera-bambini",
+    name: "Sfera Bambini",
+    category: "Infantil",
+    tagline:
+      "Histórias encantadoras, animações, músicas e descobertas feitas para os pequenos. Um espaço seguro, leve e criativo para imaginar, brincar e aprender.",
+    description:
+      "O Sfera Bambini reúne o melhor do entretenimento e aprendizado infantil em um ambiente seguro e acolhedor. Histórias animadas, músicas educativas, aventuras e descobertas criativas feitas para despertar a imaginação, estimular a curiosidade e divertir as crianças em cada fase. Um espaço pensado com carinho para toda a família acompanhar.",
+    themes: ["Histórias Infantis", "Animações", "Músicas para Crianças", "Aprendizado e Diversão"],
+    logo: "/assets/logos/webp/sfera-bambini.webp",
+    accent: "#2DD4BF",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaBambini",
+        href: "https://www.youtube.com/@SferaBambini",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferabambini",
+        href: "https://www.instagram.com/sferabambini",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferabambini",
+        href: "https://www.tiktok.com/@sferabambini",
+      },
+      {
+        platform: "x",
+        handle: "@sferabambini",
+        href: "https://x.com/SferaBambini",
+      },
+    ],
+  },
+  {
     slug: "sfera-comica",
     name: "Sfera Comica",
     category: "Humor",
@@ -337,6 +371,40 @@ export const brands: Brand[] = [
         platform: "x",
         handle: "@sferapratica",
         href: "https://x.com/sferapratica",
+      },
+    ],
+  },
+  {
+    slug: "sfera-vitale",
+    name: "Sfera Vitale",
+    category: "Saúde & Bem-estar",
+    tagline:
+      "Psicologia, neurociência, hábitos e comportamento humano. Reflexões e ciência prática para fortalecer a mente, o corpo e viver com mais clareza.",
+    description:
+      "O Sfera Vitale é dedicado ao que há de mais essencial: o funcionamento da mente e do corpo humano. Aqui reunimos psicologia prática, neurociência, filosofia aplicada, hábitos e saúde baseada em ciência para ajudar você a desenvolver foco, equilíbrio emocional e longevidade. Conteúdo direto, profundo e sem ruído para evoluir por dentro e por fora.",
+    themes: ["Psicologia e Comportamento", "Neurociência e Foco", "Hábitos e Longevidade", "Desenvolvimento Mental"],
+    logo: "/assets/logos/webp/sfera-vitale.webp",
+    accent: "#FFF",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaVitale",
+        href: "https://www.youtube.com/@SferaVitale",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferavitale",
+        href: "https://www.instagram.com/sferavitale",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferavitale",
+        href: "https://www.tiktok.com/@sferavitale",
+      },
+      {
+        platform: "x",
+        handle: "@sferavitale",
+        href: "https://x.com/SferaVitale",
       },
     ],
   },
