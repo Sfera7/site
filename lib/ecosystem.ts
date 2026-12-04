@@ -39,16 +39,11 @@ export const brands: Brand[] = [
     name: "Sfera7",
     category: "Núcleo da rede",
     tagline:
-      "Onde economia, tecnologia, cultura, jogos e comportamento humano se cruzam.",
+      "Mistérios históricos, curiosidades fascinantes e os enigmas da ciência e do mundo. Histórias intrigantes e fatos ocultos para quem gosta de explorar o desconhecido.",
     description:
-      "O Sfera7 é o ponto de encontro de todo o ecossistema Sfera. Aqui conectamos os pontos entre economia, tecnologia, cinema, jogos, música, humor e utilidade prática para revelar como essas áreas se influenciam e moldam o mundo moderno. Mais do que assuntos isolados, entregamos visão panorâmica, ensaios em vídeo, tendências e análises interdisciplinares para quem gosta de enxergar além da superfície. O núcleo central do ecossistema Sfera.",
+      "O Sfera7 é dedicado ao que intriga, desafia o senso comum e desperta a curiosidade. Aqui exploramos mistérios históricos, fenômenos inexplicados, segredos da ciência, fatos pouco conhecidos e as grandes perguntas que atravessam o tempo. Mais do que curiosidades soltas, entregamos narrativas envolventes, investigações visuais e descobertas surpreendentes para quem gosta de olhar além do óbvio. O lado mais enigmático do ecossistema Sfera.",
     themes: [
-      "Economia",
-      "Tecnologia",
-      "Cultura",
-      "Jogos",
-      "Comportamento",
-      "Visão panorâmica",
+      "Mistérios e Enigmas", "História Oculta", "Curiosidades da Ciência", "Fatos Fascinantes"
     ],
     logo: "/assets/logos/webp/sfera-7.webp",
     accent: "#a78bfa",
