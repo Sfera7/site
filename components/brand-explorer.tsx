@@ -21,7 +21,7 @@ export function BrandExplorer() {
           <div>
             <p className="section-label">{"// 02 — Ecossistema"}</p>
             <h2 className="mt-5 text-4xl font-black uppercase leading-[0.95] tracking-tight text-white sm:text-5xl">
-              Oito marcas.
+              Dez marcas.
               <br />
               <span className="text-zinc-500">Uma direção.</span>
             </h2>

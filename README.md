@@ -38,7 +38,7 @@ components/
 ├── hero.tsx             ← hero com capa, chamadas e métricas
 ├── marquee-band.tsx     ← faixa animada com as marcas
 ├── manifesto.tsx        ← posicionamento e pilares
-├── brand-explorer.tsx   ← seletor interativo das 8 marcas
+├── brand-explorer.tsx   ← seletor interativo das 10 marcas
 ├── video-widget.tsx     ← embed de vídeo do YouTube (quando houver)
 ├── channel-matrix.tsx   ← matriz marca × plataforma
 ├── site-header.tsx / site-footer.tsx

@@ -22,7 +22,7 @@ export const metadata = {
     locale: "pt_BR",
     title: `${SITE_NAME} — O quadro completo`,
     description:
-      "Economia, tecnologia, cultura, jogos e comportamento humano se cruzam. Conheça as 8 marcas do ecossistema Sfera.",
+      "Economia, tecnologia, cultura, jogos e comportamento humano se cruzam. Conheça as 10 marcas do ecossistema Sfera.",
     images: [
       {
         url: "assets/cover-share.png",
