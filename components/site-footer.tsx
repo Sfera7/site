@@ -1,6 +1,8 @@
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { BrandLogo } from "@/components/brand-logo";
 import { PlatformIcon } from "@/components/platform-icon";
+import { PlatformNav } from "@/components/platform-nav";
 import { brands, PLATFORMS } from "@/lib/ecosystem";
 
 const CANAIS_DESTAQUE = brands[0].accounts;
@@ -69,27 +71,28 @@ export function SiteFooter() {
 
       <footer className="border-t border-white/10 py-10">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-5 sm:px-8">
-          <a href="#topo" className="flex items-center gap-3">
+          <Link href="/" className="flex items-center gap-3">
             <BrandLogo brand={brands[0]} className="h-8 w-8" />
             <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-zinc-300">
               Sfera7 <span className="text-violet-400">{"//"}</span> Network
             </span>
-          </a>
+          </Link>
           <nav aria-label="Links do rodapé" className="flex flex-wrap gap-5">
             {[
-              { href: "#manifesto", label: "Manifesto" },
-              { href: "#ecosistema", label: "Ecossistema" },
-              { href: "#matriz", label: "Matriz" },
+              { href: "/#manifesto", label: "Manifesto" },
+              { href: "/#ecosistema", label: "Ecossistema" },
+              { href: "/#matriz", label: "Matriz" },
             ].map((item) => (
-              <a
+              <Link
                 key={item.href}
                 href={item.href}
                 className="font-mono text-[10px] uppercase tracking-[0.18em] text-zinc-500 transition-colors hover:text-violet-300"
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
           </nav>
+          <PlatformNav />
           <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-zinc-600">
             © {new Date().getFullYear()} Sfera7
           </span>

@@ -1,0 +1,2201 @@
+{
+  "exportedAt": "2026-12-15T14:04:15.840Z",
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "x"
+  ],
+  "accounts": [
+    {
+      "projectId": "7dc97054-5832-4241-8815-f45caaf0ef8a",
+      "projectName": "Eleitorama",
+      "accountId": "57ed64f2-3c18-4c22-b5e4-9ac6b1801747",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@eleitorama",
+      "url": "https://www.tiktok.com/@eleitorama",
+      "links": []
+    },
+    {
+      "projectId": "7dc97054-5832-4241-8815-f45caaf0ef8a",
+      "projectName": "Eleitorama",
+      "accountId": "6cff26f3-f7b4-4856-9cc2-3d66f00af79d",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@Eleitorama",
+      "url": "https://www.youtube.com/@Eleitorama",
+      "links": []
+    },
+    {
+      "projectId": "7dc97054-5832-4241-8815-f45caaf0ef8a",
+      "projectName": "Eleitorama",
+      "accountId": "4de3f94b-a822-4f3b-af16-a03b2079054b",
+      "platform": "x",
+      "label": "X",
+      "handle": "@eleitorama",
+      "url": "https://x.com/eleitorama",
+      "links": []
+    },
+    {
+      "projectId": "7dc97054-5832-4241-8815-f45caaf0ef8a",
+      "projectName": "Eleitorama",
+      "accountId": "53407fa3-508d-4548-911f-7f0acd160b1c",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@eleitorama",
+      "url": "https://instagram.com/eleitorama",
+      "links": []
+    },
+    {
+      "projectId": "7238ce5a-49b0-4bff-8317-f64d682bda0d",
+      "projectName": "Hoddzer",
+      "accountId": "6a2851ca-ffa5-4149-b411-cc595ee92e47",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@hoddzer",
+      "url": "https://www.youtube.com/@hoddzer",
+      "links": []
+    },
+    {
+      "projectId": "7238ce5a-49b0-4bff-8317-f64d682bda0d",
+      "projectName": "Hoddzer",
+      "accountId": "a964382f-18c7-4359-a345-9d98716c7e8e",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@hoddzer",
+      "url": "https://tiktok.com/@hoddzer",
+      "links": []
+    },
+    {
+      "projectId": "7238ce5a-49b0-4bff-8317-f64d682bda0d",
+      "projectName": "Hoddzer",
+      "accountId": "52cf38ab-2a67-4856-8f16-c6cc44ddfbe7",
+      "platform": "x",
+      "label": "X",
+      "handle": "@hoddzer",
+      "url": "https://x.com/hoddzer",
+      "links": []
+    },
+    {
+      "projectId": "7238ce5a-49b0-4bff-8317-f64d682bda0d",
+      "projectName": "Hoddzer",
+      "accountId": "23402725-86c9-4a23-bda4-75ce478d5832",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@hoddzer",
+      "url": "https://instagram.com/hoddzer",
+      "links": []
+    },
+    {
+      "projectId": "bfbf7a85-4ba3-485d-9f5f-477733e0afbb",
+      "projectName": "Sfera Bambini",
+      "accountId": "641b55a8-c420-45ea-bf9a-cfbef83f11ad",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaBambini",
+      "url": "https://youtube.com/@SferaBambini",
+      "links": []
+    },
+    {
+      "projectId": "bfbf7a85-4ba3-485d-9f5f-477733e0afbb",
+      "projectName": "Sfera Bambini",
+      "accountId": "7af7dce0-3273-4b76-acad-07c0848bb189",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferabambini",
+      "url": "https://tiktok.com/@sferabambini",
+      "links": []
+    },
+    {
+      "projectId": "bfbf7a85-4ba3-485d-9f5f-477733e0afbb",
+      "projectName": "Sfera Bambini",
+      "accountId": "6f53d919-b980-4410-a2ee-e14bbd734717",
+      "platform": "x",
+      "label": "X",
+      "handle": "@sferabambini",
+      "url": "https://x.com/sferabambini",
+      "links": []
+    },
+    {
+      "projectId": "bfbf7a85-4ba3-485d-9f5f-477733e0afbb",
+      "projectName": "Sfera Bambini",
+      "accountId": "88aa929e-d0f2-45f0-9622-e1cb67c3b54e",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferabambini",
+      "url": "https://instagram.com/sferabambini",
+      "links": []
+    },
+    {
+      "projectId": "7909e9a8-af32-4399-b325-885dad06145a",
+      "projectName": "Sfera Comica",
+      "accountId": "99a80542-7cc2-4ec0-adbc-b62e7e111ba0",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaComica",
+      "url": "https://www.youtube.com/@SferaComica",
+      "links": [
+        {
+          "id": "1a3742a0-b7cb-41fc-a89a-1d82641b76c8",
+          "date": "2026-12-13",
+          "time": "14:40",
+          "url": "https://youtube.com/shorts/XMjVbO6I1wY",
+          "isPrivate": false
+        },
+        {
+          "id": "5c45de17-4e99-4720-bc29-b70fc1ba27db",
+          "date": "2026-12-13",
+          "time": "12:00",
+          "url": "https://www.youtube.com/watch?v=YIAGdpP0xnk",
+          "isPrivate": false
+        },
+        {
+          "id": "2539099f-22ac-4f5e-a78a-28966842d193",
+          "date": "2026-12-13",
+          "time": "09:00",
+          "url": "https://youtube.com/shorts/nwAhQKYdVh4",
+          "isPrivate": false
+        },
+        {
+          "id": "f18182f8-af7c-4742-83a5-b578766a1ca6",
+          "date": "2026-12-08",
+          "time": "08:58",
+          "url": "https://www.youtube.com/shorts/akng3xKFuIw",
+          "isPrivate": false
+        },
+        {
+          "id": "eaea115f-6a42-4977-a0cd-f42bf401b591",
+          "date": "2026-12-06",
+          "time": "12:18",
+          "url": "https://www.youtube.com/shorts/poGG9siGLlU",
+          "isPrivate": false
+        },
+        {
+          "id": "48cd7230-7681-4b2d-8bb4-51878163dd49",
+          "date": "2026-12-04",
+          "time": "19:54",
+          "url": "https://www.youtube.com/shorts/ek3ZiVb_xCg",
+          "isPrivate": false
+        },
+        {
+          "id": "43c4e966-8b3c-4008-abc0-885d169def43",
+          "date": "2026-12-04",
+          "time": "19:22",
+          "url": "https://www.youtube.com/shorts/cknkh1_LbZY",
+          "isPrivate": false
+        },
+        {
+          "id": "fbf20348-25aa-4a94-b01c-d98565714648",
+          "date": "2026-12-04",
+          "time": "12:00",
+          "url": "https://www.youtube.com/shorts/GHgIm72cKEM",
+          "isPrivate": false
+        },
+        {
+          "id": "9425a5ac-472e-4f13-8826-fab34c77e0f9",
+          "date": "2026-12-04",
+          "time": "07:00",
+          "url": "https://www.youtube.com/shorts/Hb91bzgCqMw",
+          "isPrivate": false
+        },
+        {
+          "id": "5dac31ca-ad59-431e-b902-b2a1b76a9e1d",
+          "date": "2026-12-04",
+          "time": "01:47",
+          "url": "https://www.youtube.com/shorts/j61LOYM2I6E",
+          "isPrivate": false
+        },
+        {
+          "id": "a13077b4-10cb-455e-b96c-a75d006bb10b",
+          "date": "2026-12-03",
+          "time": "17:43",
+          "url": "https://www.youtube.com/shorts/iScpuAlPI0A",
+          "isPrivate": false
+        },
+        {
+          "id": "7c281e87-c069-48e8-a24a-3e8e8438d71b",
+          "date": "2026-12-03",
+          "time": "16:26",
+          "url": "https://www.youtube.com/shorts/nkX727z7-Ak",
+          "isPrivate": false
+        },
+        {
+          "id": "20713403-b83b-4216-b760-6104bfa4e615",
+          "date": "2026-12-03",
+          "time": "13:36",
+          "url": "https://www.youtube.com/shorts/uQsNAxr8diA",
+          "isPrivate": false
+        },
+        {
+          "id": "b0f36a86-54b3-40d6-841f-0509382bdb21",
+          "date": "2026-12-02",
+          "time": "20:24",
+          "url": "https://www.youtube.com/shorts/ujbx8o6mtXE",
+          "isPrivate": false
+        },
+        {
+          "id": "125b8da1-b967-4eef-8bf3-8b23f98e1ee0",
+          "date": "2026-12-02",
+          "time": "19:29",
+          "url": "https://www.youtube.com/shorts/vN83GYNhK20",
+          "isPrivate": false
+        },
+        {
+          "id": "0c9d49ac-0144-4ff5-957a-4034818941c0",
+          "date": "2026-12-02",
+          "time": "17:47",
+          "url": "https://www.youtube.com/shorts/M2eMo5ezxQQ",
+          "isPrivate": false
+        },
+        {
+          "id": "71a0ebf3-dd3f-41e2-8909-27214387df97",
+          "date": "2026-12-01",
+          "time": "18:33",
+          "url": "https://www.youtube.com/shorts/YYfIemWOMXs",
+          "isPrivate": false
+        },
+        {
+          "id": "8253085e-69d2-4cba-b64c-5498833552ff",
+          "date": "2026-12-01",
+          "time": "18:00",
+          "url": "https://www.youtube.com/shorts/4l7g7NsC6RU",
+          "isPrivate": false
+        },
+        {
+          "id": "1a6b29ab-0192-435e-980e-658861591176",
+          "date": "2026-12-01",
+          "time": "17:45",
+          "url": "https://www.youtube.com/shorts/2-BmWDt376s",
+          "isPrivate": false
+        },
+        {
+          "id": "df1788ba-b903-4cfc-ad32-670cb3766b0d",
+          "date": "2026-12-01",
+          "time": "15:34",
+          "url": "https://www.youtube.com/shorts/fNmDijX9HQA",
+          "isPrivate": false
+        },
+        {
+          "id": "4d5c21a0-8746-4246-9858-386aadb0faa8",
+          "date": "2026-12-01",
+          "time": "14:49",
+          "url": "https://www.youtube.com/shorts/twQ_EZPF9No",
+          "isPrivate": false
+        },
+        {
+          "id": "c020fb34-5702-498b-8a0c-1d2a4f2bd05b",
+          "date": "2026-12-01",
+          "time": "13:55",
+          "url": "https://www.youtube.com/shorts/mrmEH-JG6Jw",
+          "isPrivate": false
+        },
+        {
+          "id": "6f1676e7-f554-43a9-b7c1-d44cf4ca2b2a",
+          "date": "2026-11-30",
+          "time": "19:56",
+          "url": "https://www.youtube.com/shorts/DdFp5v__X9Y",
+          "isPrivate": false
+        },
+        {
+          "id": "f1d66af8-d0e7-437b-9374-3e5bafbde834",
+          "date": "2026-11-30",
+          "time": "19:20",
+          "url": "https://www.youtube.com/shorts/lrRyhAY7kQQ",
+          "isPrivate": false
+        },
+        {
+          "id": "21290d6d-8afb-4ca8-aa97-039695a32330",
+          "date": "2026-11-30",
+          "time": "18:40",
+          "url": "https://www.youtube.com/shorts/HXktaMT1cVY",
+          "isPrivate": false
+        },
+        {
+          "id": "de8e5bde-4390-43df-a805-d1922586751a",
+          "date": "2026-11-30",
+          "time": "15:06",
+          "url": "https://www.youtube.com/shorts/X7Qg-gVPehI",
+          "isPrivate": false
+        },
+        {
+          "id": "2c94408f-2168-46f1-bd43-4a1c2c7bcae7",
+          "date": "2026-11-30",
+          "time": "14:52",
+          "url": "https://www.youtube.com/shorts/lqN8Vd7w37Y",
+          "isPrivate": false
+        },
+        {
+          "id": "858778e5-19a5-4d51-85c1-23189fbf54f7",
+          "date": "2026-11-30",
+          "time": "14:32",
+          "url": "https://www.youtube.com/shorts/lvKa1O-Zv1A",
+          "isPrivate": false
+        },
+        {
+          "id": "fb571c77-c4fc-47a4-a26e-0866a7d422f7",
+          "date": "2026-11-29",
+          "time": "20:00",
+          "url": "https://www.youtube.com/watch?v=bUwgu5VHxQM",
+          "isPrivate": false
+        },
+        {
+          "id": "ab9df0da-7531-4b4f-9dd1-dcdfe465f606",
+          "date": "2026-11-29",
+          "time": "01:09",
+          "url": "https://www.youtube.com/shorts/vNyLCb4AEgE",
+          "isPrivate": false
+        },
+        {
+          "id": "e61d7423-08fe-4ed9-bbbf-404440f02e08",
+          "date": "2026-11-28",
+          "time": "23:42",
+          "url": "https://www.youtube.com/shorts/wWSpFl_Vdwc",
+          "isPrivate": false
+        },
+        {
+          "id": "731d8230-b68a-431f-9c31-1f3abd554fbe",
+          "date": "2026-11-28",
+          "time": "20:00",
+          "url": "https://www.youtube.com/shorts/IguM5a2Djog",
+          "isPrivate": false
+        },
+        {
+          "id": "c7e1f5ed-b01b-4595-b41d-2c355574cb45",
+          "date": "2026-11-27",
+          "time": "12:47",
+          "url": "https://www.youtube.com/shorts/wGxDE4mRy_w",
+          "isPrivate": false
+        },
+        {
+          "id": "2819b059-d257-418b-90e3-bd6acae188ff",
+          "date": "2026-11-27",
+          "time": "11:03",
+          "url": "https://www.youtube.com/shorts/E3jT-Vj7HdY",
+          "isPrivate": false
+        },
+        {
+          "id": "c2fb2182-1851-4ed9-a87a-c299a036692d",
+          "date": "2026-11-26",
+          "time": "18:13",
+          "url": "https://www.youtube.com/shorts/68v1yYThl4M",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "7909e9a8-af32-4399-b325-885dad06145a",
+      "projectName": "Sfera Comica",
+      "accountId": "11aab89a-2a51-42b7-b50e-abd00f4503ce",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferacomica",
+      "url": "https://www.tiktok.com/@sferacomica",
+      "links": [
+        {
+          "id": "a64d2b5d-9306-4b29-b536-d549c61a34d9",
+          "date": "2026-12-14",
+          "time": "20:00",
+          "url": "https://www.tiktok.com/@sferacomica/video/7719298328281779462",
+          "isPrivate": false
+        },
+        {
+          "id": "71c79840-2fd1-4fc9-8299-ba684010a0be",
+          "date": "2026-12-14",
+          "time": "19:48",
+          "url": "https://www.tiktok.com/@sferacomica/video/7719294762368470293",
+          "isPrivate": false
+        },
+        {
+          "id": "80c4bec4-d4af-464e-b223-f330630a3291",
+          "date": "2026-12-08",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7716937163018882325",
+          "isPrivate": false
+        },
+        {
+          "id": "17d22e6e-6700-4573-8e07-82d0b1e2592f",
+          "date": "2026-12-06",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7716266985079819540",
+          "isPrivate": false
+        },
+        {
+          "id": "626444c9-67c9-4e33-b04e-08f621214113",
+          "date": "2026-12-05",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7715877703789890837",
+          "isPrivate": false
+        },
+        {
+          "id": "e271e97b-39e3-49d4-831e-ef8ea7d6073b",
+          "date": "2026-12-05",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7715875860137495809",
+          "isPrivate": false
+        },
+        {
+          "id": "639f5628-3781-4943-920f-fd5e958df87f",
+          "date": "2026-12-04",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7715548095592942869",
+          "isPrivate": false
+        },
+        {
+          "id": "bf62558f-a2d2-4a58-b438-f6b06814f3e5",
+          "date": "2026-12-04",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7715547029623016724",
+          "isPrivate": false
+        },
+        {
+          "id": "ff98ce19-5748-4083-9913-aa30cf5de440",
+          "date": "2026-12-04",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7715545090940259605",
+          "isPrivate": false
+        },
+        {
+          "id": "b188a534-f606-4cb0-802c-a1d4066b90f4",
+          "date": "2026-12-03",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7715187377618226452",
+          "isPrivate": false
+        },
+        {
+          "id": "e5e1acd1-b1e5-431a-9d75-e25e81741ba3",
+          "date": "2026-12-03",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7715189396865174805",
+          "isPrivate": false
+        },
+        {
+          "id": "4f22730a-638b-446f-b651-d853fe227fc3",
+          "date": "2026-12-03",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7715184978320985345",
+          "isPrivate": false
+        },
+        {
+          "id": "521389c2-4af5-4306-95f3-10281e99aabb",
+          "date": "2026-12-03",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714903995386531092",
+          "isPrivate": false
+        },
+        {
+          "id": "39b92b20-40e3-4432-8040-41de88890640",
+          "date": "2026-12-03",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714900330403712277",
+          "isPrivate": false
+        },
+        {
+          "id": "4a571a24-cbf0-49ac-8c0c-b72ba6998f98",
+          "date": "2026-12-03",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714897730476281089",
+          "isPrivate": false
+        },
+        {
+          "id": "59045d0e-646c-45e5-b038-92c432bf7f9b",
+          "date": "2026-12-01",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714513326230785301",
+          "isPrivate": false
+        },
+        {
+          "id": "d9e23ba0-1eea-46cc-87e1-059511151e7c",
+          "date": "2026-12-01",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714511121176136980",
+          "isPrivate": false
+        },
+        {
+          "id": "8b3f4072-0154-46f1-b63b-9f8f870f5054",
+          "date": "2026-12-01",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714508864124734721",
+          "isPrivate": false
+        },
+        {
+          "id": "0b74991f-507e-4822-8d2d-4bd35448b5c9",
+          "date": "2026-12-01",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714447879892503829",
+          "isPrivate": false
+        },
+        {
+          "id": "876d3f1d-35a4-4798-a952-bb4df82e3acf",
+          "date": "2026-12-01",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714446081580338453",
+          "isPrivate": false
+        },
+        {
+          "id": "f078772d-0cd5-4c83-9891-159ecc99dc1f",
+          "date": "2026-12-01",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714444112534998292",
+          "isPrivate": false
+        },
+        {
+          "id": "68a57013-8801-4c0e-8d34-34ba9b339c22",
+          "date": "2026-11-30",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714161691553959220",
+          "isPrivate": false
+        },
+        {
+          "id": "eca3b27f-1f34-4263-a6e8-bbd04b28bd3d",
+          "date": "2026-11-30",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714159588295134470",
+          "isPrivate": false
+        },
+        {
+          "id": "640d1c78-03fe-42c2-8626-464003cd43e3",
+          "date": "2026-11-30",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714157388110105877",
+          "isPrivate": false
+        },
+        {
+          "id": "7c59451b-4190-4f45-b812-94300d75e0a4",
+          "date": "2026-11-30",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714110534009818389",
+          "isPrivate": false
+        },
+        {
+          "id": "a1acd89f-18cf-40dc-8e50-dc93bb6fbe32",
+          "date": "2026-11-30",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714108327877299477",
+          "isPrivate": false
+        },
+        {
+          "id": "4a6db4a3-b633-43b7-8f3b-43050df85ce0",
+          "date": "2026-11-30",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7714106891131047188",
+          "isPrivate": false
+        },
+        {
+          "id": "bea77aa2-a13d-4a9f-8a27-a54816f8beb1",
+          "date": "2026-11-29",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7713617939659869461",
+          "isPrivate": false
+        },
+        {
+          "id": "725161aa-c5b7-4de6-9cda-c0e545db2659",
+          "date": "2026-11-29",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7713614952833109269",
+          "isPrivate": false
+        },
+        {
+          "id": "3ef418b7-3894-4236-8e2f-c447f06a67be",
+          "date": "2026-11-29",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7713612864363236629",
+          "isPrivate": false
+        },
+        {
+          "id": "52e29911-1d67-4d0a-aded-8ca8c6f26ac0",
+          "date": "2026-11-27",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7712883489439288596",
+          "isPrivate": false
+        },
+        {
+          "id": "9c79a277-8b90-44a6-b3ab-470ae54e6bf3",
+          "date": "2026-11-27",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7712880931233008916",
+          "isPrivate": false
+        },
+        {
+          "id": "f25e7c6b-8927-41d5-afe4-fef16b08bd50",
+          "date": "2026-11-26",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferacomica/video/7712600751251508500",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "7909e9a8-af32-4399-b325-885dad06145a",
+      "projectName": "Sfera Comica",
+      "accountId": "7fa445d3-4d2b-451a-9fae-4f0c23d0917b",
+      "platform": "x",
+      "label": "X",
+      "handle": "@SferaComica",
+      "url": "https://x.com/SferaComica",
+      "links": [
+        {
+          "id": "b1a312a3-b70a-43aa-b778-8b45a9ac1182",
+          "date": "2026-12-08",
+          "time": "10:59",
+          "url": "https://x.com/SferaComica/status/2130301217301520829",
+          "isPrivate": false
+        },
+        {
+          "id": "2f27286f-42e0-4e5e-b3e9-8bfed2d8cd43",
+          "date": "2026-12-08",
+          "time": "10:58",
+          "url": "https://x.com/SferaComica/status/2130301106907402405",
+          "isPrivate": false
+        },
+        {
+          "id": "58c540b6-9e32-4bcb-a28f-044d6013564c",
+          "date": "2026-12-05",
+          "time": "12:41",
+          "url": "https://x.com/SferaComica/status/2129239790075748572",
+          "isPrivate": false
+        },
+        {
+          "id": "9a345efa-ce59-4eb2-9219-833b95f39e02",
+          "date": "2026-12-05",
+          "time": "12:40",
+          "url": "https://x.com/SferaComica/status/2129239372419465542",
+          "isPrivate": false
+        },
+        {
+          "id": "a2a49001-4469-40b1-a0b9-373f5582896f",
+          "date": "2026-12-05",
+          "time": "12:39",
+          "url": "https://x.com/SferaComica/status/2129239266823651611",
+          "isPrivate": false
+        },
+        {
+          "id": "701394f8-7066-43f0-acaa-31ee88ba2f33",
+          "date": "2026-12-05",
+          "time": "12:39",
+          "url": "https://x.com/SferaComica/status/2129239171134865592",
+          "isPrivate": false
+        },
+        {
+          "id": "4c71e027-6ec4-496c-ac7f-7e62a333fc59",
+          "date": "2026-12-05",
+          "time": "12:38",
+          "url": "https://x.com/SferaComica/status/2129239072363159732",
+          "isPrivate": false
+        },
+        {
+          "id": "1eedbc3c-30f8-440d-95ec-15db4ccce9c1",
+          "date": "2026-12-05",
+          "time": "12:38",
+          "url": "https://x.com/SferaComica/status/2129238983330717977",
+          "isPrivate": false
+        },
+        {
+          "id": "cc250511-b626-45ff-9758-b9a069c30bce",
+          "date": "2026-12-05",
+          "time": "12:38",
+          "url": "https://x.com/SferaComica/status/2129238881853747674",
+          "isPrivate": false
+        },
+        {
+          "id": "a5beb209-2691-4b17-8972-88dab15785a0",
+          "date": "2026-12-05",
+          "time": "12:36",
+          "url": "https://x.com/SferaComica/status/2129238533546156353",
+          "isPrivate": false
+        },
+        {
+          "id": "baa87991-f2b4-4ca3-9bfc-83f350d20d0c",
+          "date": "2026-12-05",
+          "time": "12:36",
+          "url": "https://x.com/SferaComica/status/2129238378717610109",
+          "isPrivate": false
+        },
+        {
+          "id": "dcd52957-e599-4e82-abab-370e3d04c811",
+          "date": "2026-12-05",
+          "time": "12:35",
+          "url": "https://x.com/SferaComica/status/2129238249084264853",
+          "isPrivate": false
+        },
+        {
+          "id": "21239cde-99a2-4c46-95fa-3aacb96fa291",
+          "date": "2026-12-05",
+          "time": "12:35",
+          "url": "https://x.com/SferaComica/status/2129238115470492048",
+          "isPrivate": false
+        },
+        {
+          "id": "0d3f3eb8-0b06-4f51-bbfc-e60ecd7a48be",
+          "date": "2026-12-05",
+          "time": "12:34",
+          "url": "https://x.com/SferaComica/status/2129237997451182233",
+          "isPrivate": false
+        },
+        {
+          "id": "59f0d205-80e4-413e-85ac-627b0aa85521",
+          "date": "2026-12-05",
+          "time": "12:33",
+          "url": "https://x.com/SferaComica/status/2129237843851595906",
+          "isPrivate": false
+        },
+        {
+          "id": "504f8cd1-ef3e-472d-b461-796463ecd101",
+          "date": "2026-12-05",
+          "time": "12:33",
+          "url": "https://x.com/SferaComica/status/2129237724406145318",
+          "isPrivate": false
+        },
+        {
+          "id": "86bf1a2a-3fdd-4ee9-bae7-54eb54570c67",
+          "date": "2026-12-05",
+          "time": "12:33",
+          "url": "https://x.com/SferaComica/status/2129237618416128358",
+          "isPrivate": false
+        },
+        {
+          "id": "0cc67c70-f3ba-46ea-9422-67c5d542bb1d",
+          "date": "2026-12-05",
+          "time": "12:32",
+          "url": "https://x.com/SferaComica/status/2129237466141835466",
+          "isPrivate": false
+        },
+        {
+          "id": "e1e31b7a-74c2-4e82-8d0b-4c8f7dc05e03",
+          "date": "2026-12-05",
+          "time": "12:31",
+          "url": "https://x.com/SferaComica/status/2129237348961415647",
+          "isPrivate": false
+        },
+        {
+          "id": "64019224-a293-49b2-a587-fdb6b5d92f97",
+          "date": "2026-12-05",
+          "time": "12:31",
+          "url": "https://x.com/SferaComica/status/2129237223060963710",
+          "isPrivate": false
+        },
+        {
+          "id": "8dbedc3b-e335-4d3e-bb42-590ddc05256c",
+          "date": "2026-12-05",
+          "time": "12:30",
+          "url": "https://x.com/SferaComica/status/2129236928537227667",
+          "isPrivate": false
+        },
+        {
+          "id": "579f6d01-f710-402b-9c08-a87253052aee",
+          "date": "2026-12-05",
+          "time": "12:29",
+          "url": "https://x.com/SferaComica/status/2129236791253176629",
+          "isPrivate": false
+        },
+        {
+          "id": "d1070af2-a28b-4172-b406-265cefc7f375",
+          "date": "2026-12-05",
+          "time": "12:29",
+          "url": "https://x.com/SferaComica/status/2129236607836266551",
+          "isPrivate": false
+        },
+        {
+          "id": "acbfac86-4247-4eb9-b9c0-cce22eb9f002",
+          "date": "2026-12-05",
+          "time": "12:28",
+          "url": "https://x.com/SferaComica/status/2129236392022565147",
+          "isPrivate": false
+        },
+        {
+          "id": "753cc90d-7b96-4526-a24f-198fa15471f4",
+          "date": "2026-12-05",
+          "time": "12:27",
+          "url": "https://x.com/SferaComica/status/2129236186250068411",
+          "isPrivate": false
+        },
+        {
+          "id": "a9dd80f4-25f4-4d72-8ce5-4ddd38fe5a88",
+          "date": "2026-12-05",
+          "time": "12:26",
+          "url": "https://x.com/SferaComica/status/2129235942091223064",
+          "isPrivate": false
+        },
+        {
+          "id": "bef8b875-2f5c-481a-8045-9110f5182883",
+          "date": "2026-11-29",
+          "time": "12:35",
+          "url": "https://x.com/SferaComica/status/2127063791087059024",
+          "isPrivate": false
+        },
+        {
+          "id": "640b535c-2454-464c-b965-83cfaedd46e1",
+          "date": "2026-11-29",
+          "time": "12:23",
+          "url": "https://x.com/SferaComica/status/2127060871889219679",
+          "isPrivate": false
+        },
+        {
+          "id": "980358a2-063a-4ad6-b67a-8e0ab3e44e43",
+          "date": "2026-11-29",
+          "time": "12:18",
+          "url": "https://x.com/SferaComica/status/2127059628001243240",
+          "isPrivate": false
+        },
+        {
+          "id": "ea739942-2842-4781-95f9-33477ed5d348",
+          "date": "2026-11-27",
+          "time": "14:48",
+          "url": "https://x.com/SferaComica/status/2126372641682633122",
+          "isPrivate": false
+        },
+        {
+          "id": "0f863c47-1dfb-47c9-9e1b-d51513076d00",
+          "date": "2026-11-27",
+          "time": "14:47",
+          "url": "https://x.com/SferaComica/status/2126372358982353038",
+          "isPrivate": false
+        },
+        {
+          "id": "a56e67fb-1d4b-48cc-b5ed-e29b00ec055b",
+          "date": "2026-11-26",
+          "time": "23:00",
+          "url": "https://x.com/SferaComica/status/2126134032035668137",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "7909e9a8-af32-4399-b325-885dad06145a",
+      "projectName": "Sfera Comica",
+      "accountId": "572271a4-5f33-4865-951c-6a2ed1df3732",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferacomica",
+      "url": "https://www.instagram.com/sferacomica",
+      "links": [
+        {
+          "id": "e9e33eef-a344-4e48-91bb-75ee8526336c",
+          "date": "2026-12-14",
+          "time": "19:55",
+          "url": "https://www.instagram.com/p/Dg8kTXgxlH2",
+          "isPrivate": false
+        },
+        {
+          "id": "6cda013c-3059-4e78-bc92-9b21f8326ed2",
+          "date": "2026-12-14",
+          "time": "19:41",
+          "url": "https://www.instagram.com/p/Dg8i0_pxdeg",
+          "isPrivate": false
+        },
+        {
+          "id": "b8f03660-bcd2-4772-a133-a1bfb75552a5",
+          "date": "2026-12-08",
+          "time": "11:14",
+          "url": "https://www.instagram.com/p/DgsMOHTBZhR",
+          "isPrivate": false
+        },
+        {
+          "id": "8db5ed91-a0ef-4347-8969-fb7bf95d419c",
+          "date": "2026-12-06",
+          "time": "15:54",
+          "url": "https://www.instagram.com/p/Dgniqe2Brnp",
+          "isPrivate": false
+        },
+        {
+          "id": "211fe343-9401-4771-96ff-550dff8bb47f",
+          "date": "2026-12-05",
+          "time": "14:44",
+          "url": "https://www.instagram.com/p/Dgk18Vehbp8",
+          "isPrivate": false
+        },
+        {
+          "id": "6e67064c-14ea-4378-8583-b0df9e9f46b0",
+          "date": "2026-12-05",
+          "time": "14:37",
+          "url": "https://www.instagram.com/p/Dgk1MEzhjCs",
+          "isPrivate": false
+        },
+        {
+          "id": "f5f4b791-48c2-4066-a789-2da758c682d6",
+          "date": "2026-12-04",
+          "time": "17:25",
+          "url": "https://www.instagram.com/p/DgijoVxBvJV",
+          "isPrivate": false
+        },
+        {
+          "id": "314d174c-a2fc-4120-ac20-93930bbe0c72",
+          "date": "2026-12-04",
+          "time": "17:21",
+          "url": "https://www.instagram.com/p/DgijKxuhe8M",
+          "isPrivate": false
+        },
+        {
+          "id": "cb1e86b1-cf9e-4e7d-aee1-4484b38dbc90",
+          "date": "2026-12-04",
+          "time": "17:14",
+          "url": "https://www.instagram.com/p/DgiiT3EhgYB",
+          "isPrivate": false
+        },
+        {
+          "id": "16b57089-3de3-4e4c-840a-cabc10ce678f",
+          "date": "2026-12-03",
+          "time": "18:11",
+          "url": "https://www.instagram.com/p/DggEDE-Aski",
+          "isPrivate": false
+        },
+        {
+          "id": "dbc645e4-7e1a-4bf0-adc7-3f23fc93a296",
+          "date": "2026-12-03",
+          "time": "18:04",
+          "url": "https://www.instagram.com/p/DggDDIHBjzL",
+          "isPrivate": false
+        },
+        {
+          "id": "f81e5961-d7a9-45af-b4d4-8b71ec1a4b6e",
+          "date": "2026-12-03",
+          "time": "17:55",
+          "url": "https://www.instagram.com/p/DggCO2ah20X",
+          "isPrivate": false
+        },
+        {
+          "id": "605c4ce2-24a7-4b47-a64c-a40d585a3934",
+          "date": "2026-12-02",
+          "time": "23:44",
+          "url": "https://www.instagram.com/p/DgeFY3eBmhV",
+          "isPrivate": false
+        },
+        {
+          "id": "6ee4ac4f-cb3c-4ddb-a53b-d4c9700fe751",
+          "date": "2026-12-02",
+          "time": "23:30",
+          "url": "https://www.instagram.com/p/DgeDt-wgBUA",
+          "isPrivate": false
+        },
+        {
+          "id": "6249a528-3412-4a6c-a4ad-ed757874a8f5",
+          "date": "2026-12-02",
+          "time": "23:21",
+          "url": "https://www.instagram.com/p/DgeCtjkhhj6",
+          "isPrivate": false
+        },
+        {
+          "id": "4c031dfd-7ca2-4ada-a45f-dcb553526e95",
+          "date": "2026-12-01",
+          "time": "22:27",
+          "url": "https://www.instagram.com/p/DgbXrnARMCw",
+          "isPrivate": false
+        },
+        {
+          "id": "5f909bfb-6df4-43e1-a83b-a797050ee1a9",
+          "date": "2026-12-01",
+          "time": "22:19",
+          "url": "https://www.instagram.com/p/DgbW1hsxPia",
+          "isPrivate": false
+        },
+        {
+          "id": "a5552dae-d5a0-4ede-8476-435c52b21ea3",
+          "date": "2026-12-01",
+          "time": "22:09",
+          "url": "https://www.instagram.com/p/DgbVuomxr3O",
+          "isPrivate": false
+        },
+        {
+          "id": "bcd00b3e-c48f-48b6-a432-09b401f15bb9",
+          "date": "2026-12-01",
+          "time": "18:15",
+          "url": "https://www.instagram.com/p/Dga624DBAJ-",
+          "isPrivate": false
+        },
+        {
+          "id": "fa98db09-a3b8-4a2c-b7ea-bde0ddb9d63f",
+          "date": "2026-12-01",
+          "time": "18:07",
+          "url": "https://www.instagram.com/p/Dga56i-h3ww",
+          "isPrivate": false
+        },
+        {
+          "id": "8c635e24-bae4-4497-a9f6-c1f462cc27c3",
+          "date": "2026-12-01",
+          "time": "17:59",
+          "url": "https://www.instagram.com/p/Dga4-hcB7J-",
+          "isPrivate": false
+        },
+        {
+          "id": "439ed4d1-ba7e-4f0f-aeef-69a9df26ae2a",
+          "date": "2026-11-30",
+          "time": "23:43",
+          "url": "https://www.instagram.com/p/DgY7qVfRKT5",
+          "isPrivate": false
+        },
+        {
+          "id": "c377e32a-e2fd-48c9-acf8-f0b6571cb666",
+          "date": "2026-11-30",
+          "time": "23:36",
+          "url": "https://www.instagram.com/p/DgY6xsvRX4U",
+          "isPrivate": false
+        },
+        {
+          "id": "639eaf8e-038e-4816-8b67-8f88eba29c4d",
+          "date": "2026-11-30",
+          "time": "23:27",
+          "url": "https://www.instagram.com/p/DgY50oXRfg1",
+          "isPrivate": false
+        },
+        {
+          "id": "a4cc0cdd-b95b-4274-bd8f-07b608bd6b45",
+          "date": "2026-11-30",
+          "time": "20:26",
+          "url": "https://www.instagram.com/p/DgYlJBHxdIk",
+          "isPrivate": false
+        },
+        {
+          "id": "998e4e7b-cbb2-4f73-87e3-599889aa0ae1",
+          "date": "2026-11-30",
+          "time": null,
+          "url": "https://www.instagram.com/p/DgYkNcsx1oJ",
+          "isPrivate": false
+        },
+        {
+          "id": "fdb0e270-73bb-47cb-88ee-25de2d750ec0",
+          "date": "2026-11-30",
+          "time": null,
+          "url": "https://www.instagram.com/p/DgYjq0Cxh0X",
+          "isPrivate": false
+        },
+        {
+          "id": "e6f73fa7-101c-4254-878c-f84536a9c4bd",
+          "date": "2026-11-29",
+          "time": null,
+          "url": "https://www.instagram.com/p/DgVH8UERsbG",
+          "isPrivate": false
+        },
+        {
+          "id": "f9d4ec91-e003-4564-8fb0-6c462829ae22",
+          "date": "2026-11-29",
+          "time": null,
+          "url": "https://www.instagram.com/p/DgVJ1VRRCkD",
+          "isPrivate": false
+        },
+        {
+          "id": "7bfb8301-d344-4a0e-952a-6e66c0319ee2",
+          "date": "2026-11-29",
+          "time": null,
+          "url": "https://www.instagram.com/p/DgVJBGxxIr9",
+          "isPrivate": false
+        },
+        {
+          "id": "38b09a10-4e91-4bac-ac44-14b3700f26d0",
+          "date": "2026-11-27",
+          "time": null,
+          "url": "https://www.instagram.com/p/DgQEKgrRErr",
+          "isPrivate": false
+        },
+        {
+          "id": "fc9aa168-f46e-4eda-8fda-535074d6db8e",
+          "date": "2026-11-27",
+          "time": null,
+          "url": "https://www.instagram.com/p/DgQDC6ix-Wo",
+          "isPrivate": false
+        },
+        {
+          "id": "460989df-aeef-456d-b0a3-54929631fc85",
+          "date": "2026-11-26",
+          "time": null,
+          "url": "https://www.instagram.com/p/DgOEz7aBGJ6",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "3c3ab854-cac9-43b1-b175-ec57ad881cf8",
+      "projectName": "Sfera Epica",
+      "accountId": "74cf5af0-573f-4b68-b870-f5a7ea10002d",
+      "platform": "x",
+      "label": "X",
+      "handle": "@sferaepica",
+      "url": "https://x.com/sferaepica",
+      "links": [
+        {
+          "id": "3e437c7d-ae3c-4875-9522-61f6968dced2",
+          "date": "2026-12-09",
+          "time": "16:30",
+          "url": "https://x.com/SferaEpica/status/2130746609394942125",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "3c3ab854-cac9-43b1-b175-ec57ad881cf8",
+      "projectName": "Sfera Epica",
+      "accountId": "0f3343c9-27fe-4067-b191-481c364904ff",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferaepica",
+      "url": "https://tiktok.com/@sferaepica",
+      "links": [
+        {
+          "id": "0e2bef28-9696-4498-99b2-37497ddf2735",
+          "date": "2026-12-14",
+          "time": "19:29",
+          "url": "https://www.tiktok.com/@sferaepica/video/7719289914314984724",
+          "isPrivate": false
+        },
+        {
+          "id": "c01cad97-ebcd-4530-b729-4e699da20de9",
+          "date": "2026-11-28",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaepica/video/7713253872755641621",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "3c3ab854-cac9-43b1-b175-ec57ad881cf8",
+      "projectName": "Sfera Epica",
+      "accountId": "21185b0d-a847-4e7a-954c-f56bfcda1067",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferaepica",
+      "url": "https://instagram.com/sferaepica",
+      "links": [
+        {
+          "id": "6a23d0f5-9ca6-409a-bb3f-ffd3f45a0189",
+          "date": "2026-12-14",
+          "time": "19:22",
+          "url": "https://www.instagram.com/p/Dg8g3l5NWhK",
+          "isPrivate": false
+        },
+        {
+          "id": "8c87aa0d-596e-41ba-943d-05997cbf5fab",
+          "date": "2026-11-28",
+          "time": "13:02",
+          "url": "https://www.instagram.com/p/DgSothnhusy",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "3c3ab854-cac9-43b1-b175-ec57ad881cf8",
+      "projectName": "Sfera Epica",
+      "accountId": "249fd01b-f0b1-4a75-bbaa-9b91267d0b7a",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaEpica",
+      "url": "https://youtube.com/@SferaEpica",
+      "links": [
+        {
+          "id": "6cb9bd45-5230-4512-a982-bb86a3c9897b",
+          "date": "2026-12-14",
+          "time": "15:45",
+          "url": "https://youtube.com/shorts/n6y5j0jli9Y",
+          "isPrivate": false
+        },
+        {
+          "id": "c4fc01ed-af0d-4911-9d92-ba1d43ca8523",
+          "date": "2026-11-28",
+          "time": "12:00",
+          "url": "https://www.youtube.com/shorts/Ne3yYWGStlM",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "fbedba80-92ea-4db7-a9f9-f506508dd45d",
+      "projectName": "Sfera Logica",
+      "accountId": "096bc407-60d0-4209-a9b4-2101ee4b9d55",
+      "platform": "x",
+      "label": "X",
+      "handle": "@sferalogica",
+      "url": "https://x.com/sferalogica",
+      "links": []
+    },
+    {
+      "projectId": "fbedba80-92ea-4db7-a9f9-f506508dd45d",
+      "projectName": "Sfera Logica",
+      "accountId": "3150480a-d352-4d9d-a410-fbbc6e6e9136",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferalogica",
+      "url": "https://tiktok.com/@sferalogica",
+      "links": [
+        {
+          "id": "3970e3d7-b39c-46da-b6a7-167411c501d6",
+          "date": "2026-12-11",
+          "time": "17:09",
+          "url": "https://www.tiktok.com/@sferalogica/video/7718141016548642069",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "fbedba80-92ea-4db7-a9f9-f506508dd45d",
+      "projectName": "Sfera Logica",
+      "accountId": "64ddc905-26ce-4a12-87be-30bb27d9e22d",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferalogica",
+      "url": "https://instagram.com/sferalogica",
+      "links": [
+        {
+          "id": "d16d6356-6ca8-44f9-b7a5-97d37500dedb",
+          "date": "2026-12-11",
+          "time": "17:05",
+          "url": "https://www.instagram.com/p/Dg0izsnzl-a",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "fbedba80-92ea-4db7-a9f9-f506508dd45d",
+      "projectName": "Sfera Logica",
+      "accountId": "48bda4f2-37ce-4a8d-82f0-bdf8791ed982",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaLogica",
+      "url": "https://youtube.com/@SferaLogica",
+      "links": [
+        {
+          "id": "84b81830-686a-4cd2-88f7-977227794e55",
+          "date": "2026-12-15",
+          "time": "07:00",
+          "url": "https://youtube.com/shorts/rcdiRuN4cHI",
+          "isPrivate": false
+        },
+        {
+          "id": "ecf8e9b9-4545-4b66-96db-af9dbd2ab96c",
+          "date": "2026-12-11",
+          "time": "13:15",
+          "url": "https://youtube.com/shorts/SPf_jv4X7O8",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "f3b5cd36-0202-47b3-a0c7-326266d0cfa2",
+      "projectName": "Sfera Ludica",
+      "accountId": "e35e94ee-4497-4365-96f7-d1d6b733f1de",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaLudica",
+      "url": "https://www.youtube.com/@SferaLudica",
+      "links": [
+        {
+          "id": "23b3a0a3-c253-48bd-ba96-909ab786b20a",
+          "date": "2026-12-07",
+          "time": "12:26",
+          "url": "https://www.youtube.com/shorts/iv1G55etq8o",
+          "isPrivate": false
+        },
+        {
+          "id": "391d4811-693a-4376-831e-1b5aed0ab9a9",
+          "date": "2026-12-07",
+          "time": "11:18",
+          "url": "https://www.youtube.com/shorts/-aVRnzdOH1w",
+          "isPrivate": false
+        },
+        {
+          "id": "6290ed25-b2c9-490e-b0aa-ceb9173dd08b",
+          "date": "2026-11-25",
+          "time": "22:26",
+          "url": "https://www.youtube.com/shorts/sILVk7657wY",
+          "isPrivate": false
+        },
+        {
+          "id": "782105a9-5be2-455e-87e9-be6c31340041",
+          "date": "2026-11-25",
+          "time": "13:36",
+          "url": "https://www.youtube.com/shorts/VTIV56u3DoM",
+          "isPrivate": false
+        },
+        {
+          "id": "cb8bca6f-fb9d-4b2b-9230-725b64d2876e",
+          "date": "2026-11-25",
+          "time": "11:41",
+          "url": "https://www.youtube.com/shorts/6E9QS4N5ao0",
+          "isPrivate": false
+        },
+        {
+          "id": "8daa0e49-c5c3-4fcd-b35b-1805cad5c656",
+          "date": "2026-11-24",
+          "time": "00:33",
+          "url": "https://www.youtube.com/shorts/U8QNX6mU6_c",
+          "isPrivate": false
+        },
+        {
+          "id": "79514b64-56a5-4afa-b46d-0012d62ab0e0",
+          "date": "2026-11-23",
+          "time": "23:37",
+          "url": "https://www.youtube.com/shorts/9BrqLo74mPA",
+          "isPrivate": false
+        },
+        {
+          "id": "4669fecd-82a9-4b7c-8f83-3c8406018b64",
+          "date": "2026-11-23",
+          "time": "16:20",
+          "url": "https://www.youtube.com/shorts/bM74axXhFNk",
+          "isPrivate": false
+        },
+        {
+          "id": "06d4d343-ee35-4e5a-8ca8-c1738dfbd004",
+          "date": "2026-11-23",
+          "time": "00:10",
+          "url": "https://www.youtube.com/shorts/ri1gO2LGdC4",
+          "isPrivate": false
+        },
+        {
+          "id": "c315bd5e-5f8e-4bbf-b740-7f12e80b4db8",
+          "date": "2026-11-22",
+          "time": "16:24",
+          "url": "https://www.youtube.com/shorts/FZ1hxk2ZMpk",
+          "isPrivate": false
+        },
+        {
+          "id": "ccb644d3-74e3-480b-8869-77d04f3dab93",
+          "date": "2026-11-22",
+          "time": "13:27",
+          "url": "https://www.youtube.com/shorts/VtXJqedStyY",
+          "isPrivate": false
+        },
+        {
+          "id": "990aa98b-c157-449e-8f76-37a38c708097",
+          "date": "2026-11-22",
+          "time": "01:32",
+          "url": "https://www.youtube.com/shorts/IuceXjV1UJI",
+          "isPrivate": false
+        },
+        {
+          "id": "02398e5a-b74a-4472-b3d1-7fefde898a39",
+          "date": "2026-11-21",
+          "time": "14:28",
+          "url": "https://www.youtube.com/shorts/aiLKkZ1CUfo",
+          "isPrivate": false
+        },
+        {
+          "id": "9b961f64-7e01-4065-8898-8c04b684039e",
+          "date": "2026-11-21",
+          "time": "13:39",
+          "url": "https://www.youtube.com/shorts/OZQpPuQO5BU",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "f3b5cd36-0202-47b3-a0c7-326266d0cfa2",
+      "projectName": "Sfera Ludica",
+      "accountId": "2d565a5d-abc5-47d9-ba24-75b914e40edd",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferaludica",
+      "url": "https://www.tiktok.com/@sferaludica",
+      "links": [
+        {
+          "id": "e825dce4-19a1-4140-a213-19f1e533eab8",
+          "date": "2026-12-07",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7716597261794413845",
+          "isPrivate": false
+        },
+        {
+          "id": "9b365a27-dcb8-43e2-bf52-808f6436749a",
+          "date": "2026-12-07",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7716587026501373205",
+          "isPrivate": false
+        },
+        {
+          "id": "983995dd-adb2-449c-8f1a-f51149079263",
+          "date": "2026-11-25",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7712292186448088321",
+          "isPrivate": false
+        },
+        {
+          "id": "fb51d232-e103-4930-a369-18eec2cc0b95",
+          "date": "2026-11-25",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7712289596519828757",
+          "isPrivate": false
+        },
+        {
+          "id": "59222563-37a7-4544-ad7a-e8d6f9b9c991",
+          "date": "2026-11-25",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7712287922539547910",
+          "isPrivate": false
+        },
+        {
+          "id": "0f0a9aa4-720f-4218-b982-816ebedc7231",
+          "date": "2026-11-24",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7711583200191040774",
+          "isPrivate": false
+        },
+        {
+          "id": "630663b2-e711-451b-927e-4592a0f1af5f",
+          "date": "2026-11-24",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7711581186627210516",
+          "isPrivate": false
+        },
+        {
+          "id": "2b72c273-95e8-44d7-9ff0-3ec90eb1689a",
+          "date": "2026-11-24",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7711578890954706196",
+          "isPrivate": false
+        },
+        {
+          "id": "10103737-9034-443b-a437-1e73f523cd7f",
+          "date": "2026-11-23",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7711246624307023125",
+          "isPrivate": false
+        },
+        {
+          "id": "5cd0d95f-fed1-4127-a96b-a358a32a7f34",
+          "date": "2026-11-22",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7711083139787001094",
+          "isPrivate": false
+        },
+        {
+          "id": "adfa6f57-2d9b-4ae5-a5e6-f07ac1349676",
+          "date": "2026-11-22",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7711081501634366741",
+          "isPrivate": false
+        },
+        {
+          "id": "dab0f20c-81b3-4ab7-afe3-1e402377f722",
+          "date": "2026-11-22",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7710852970522365205",
+          "isPrivate": false
+        },
+        {
+          "id": "584af464-79fd-454f-9f80-3967356a0214",
+          "date": "2026-11-21",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7710683761729604884",
+          "isPrivate": false
+        },
+        {
+          "id": "936c11c0-2dff-42e8-9632-01c7f89fd709",
+          "date": "2026-11-21",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferaludica/video/7710682066819484949",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "f3b5cd36-0202-47b3-a0c7-326266d0cfa2",
+      "projectName": "Sfera Ludica",
+      "accountId": "d6505c42-d690-49b6-9d92-c155c9085365",
+      "platform": "x",
+      "label": "X",
+      "handle": "@SferaLudica",
+      "url": "https://x.com/SferaLudica",
+      "links": [
+        {
+          "id": "9aa7ce04-c6d1-4c64-9536-90f8e215c9d0",
+          "date": "2026-12-08",
+          "time": "11:06",
+          "url": "https://x.com/SferaLudica/status/2130302894695964872",
+          "isPrivate": false
+        },
+        {
+          "id": "e9bd05ce-1cf0-432b-8296-acda35175381",
+          "date": "2026-12-08",
+          "time": "11:05",
+          "url": "https://x.com/SferaLudica/status/2130302798990319842",
+          "isPrivate": false
+        },
+        {
+          "id": "69cc6216-72b4-4200-a029-ba666de56cfd",
+          "date": "2026-12-08",
+          "time": "11:05",
+          "url": "https://x.com/SferaLudica/status/2130302698620612960",
+          "isPrivate": false
+        },
+        {
+          "id": "5f920d10-6969-41da-a2b7-7a1e8a071ee2",
+          "date": "2026-12-08",
+          "time": "11:04",
+          "url": "https://x.com/SferaLudica/status/2130302601921020413",
+          "isPrivate": false
+        },
+        {
+          "id": "2713869f-de58-4200-964e-89a21092da67",
+          "date": "2026-12-08",
+          "time": "11:04",
+          "url": "https://x.com/SferaLudica/status/2130302488058171893",
+          "isPrivate": false
+        },
+        {
+          "id": "9a73e9fb-6799-4232-bae0-9f11e786c815",
+          "date": "2026-12-08",
+          "time": "11:03",
+          "url": "https://x.com/SferaLudica/status/2130302232423788795",
+          "isPrivate": false
+        },
+        {
+          "id": "44788f48-6b37-4d48-ae73-6f445f91f9fe",
+          "date": "2026-12-08",
+          "time": "11:03",
+          "url": "https://x.com/SferaLudica/status/2130302343887364108",
+          "isPrivate": false
+        },
+        {
+          "id": "fbe44bb3-9bbc-49dc-8631-b3a961d216f0",
+          "date": "2026-12-08",
+          "time": "11:03",
+          "url": "https://x.com/SferaLudica/status/2130302143940747499",
+          "isPrivate": false
+        },
+        {
+          "id": "48b63150-7f99-4107-a10d-d92b682ba2ba",
+          "date": "2026-12-08",
+          "time": "11:02",
+          "url": "https://x.com/SferaLudica/status/2130302011430035762",
+          "isPrivate": false
+        },
+        {
+          "id": "ed12bc28-75ac-4731-a1ff-ad95d6b98c92",
+          "date": "2026-12-08",
+          "time": "11:02",
+          "url": "https://x.com/SferaLudica/status/2130301907704959360",
+          "isPrivate": false
+        },
+        {
+          "id": "1a984999-0f0d-40de-b43e-ef8617ceadbd",
+          "date": "2026-12-08",
+          "time": "11:01",
+          "url": "https://x.com/SferaLudica/status/2130301802067173799",
+          "isPrivate": false
+        },
+        {
+          "id": "4ebaa127-b2b1-4743-9662-9ff126531d91",
+          "date": "2026-11-26",
+          "time": "10:48",
+          "url": "https://x.com/SferaLudica/status/2125949700146667662",
+          "isPrivate": false
+        },
+        {
+          "id": "93045c98-d569-418e-8f4b-02573047746a",
+          "date": "2026-11-26",
+          "time": "10:33",
+          "url": "https://x.com/SferaLudica/status/2125945991450997247",
+          "isPrivate": false
+        },
+        {
+          "id": "854640f7-383b-45b8-8500-901c9921128e",
+          "date": "2026-11-26",
+          "time": "10:14",
+          "url": "https://x.com/SferaLudica/status/2125941306899710233",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "f3b5cd36-0202-47b3-a0c7-326266d0cfa2",
+      "projectName": "Sfera Ludica",
+      "accountId": "67ac798c-6caa-41a4-9fc4-c55c1ad5b042",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferaludica",
+      "url": "https://www.instagram.com/sferaludica",
+      "links": [
+        {
+          "id": "37e654d6-c778-49a0-ae5a-6ee0ae66c0ea",
+          "date": "2026-12-07",
+          "time": "13:16",
+          "url": "https://www.instagram.com/p/Dgp1UxwoPfn",
+          "isPrivate": false
+        },
+        {
+          "id": "37dffd2f-6100-4878-8aa4-11f1ed9abed8",
+          "date": "2026-12-07",
+          "time": "12:35",
+          "url": "https://www.instagram.com/p/DgpwybToc5d",
+          "isPrivate": false
+        },
+        {
+          "id": "52e86f0e-727d-4802-ae68-949af82789bb",
+          "date": "2026-11-25",
+          "time": "22:50",
+          "url": "https://www.instagram.com/p/DgL9jsDIbn6",
+          "isPrivate": false
+        },
+        {
+          "id": "641c850b-9ed6-48e2-95b0-e8f1f014e2d3",
+          "date": "2026-11-25",
+          "time": "22:40",
+          "url": "https://www.instagram.com/p/DgL8hPFINTN",
+          "isPrivate": false
+        },
+        {
+          "id": "995a20b4-a374-4b87-b99b-b5b001b2135b",
+          "date": "2026-11-25",
+          "time": "22:33",
+          "url": "https://www.instagram.com/p/DgL7q4vofe8",
+          "isPrivate": false
+        },
+        {
+          "id": "e24e5b94-3589-496f-b4c3-b31e33ac36bf",
+          "date": "2026-11-24",
+          "time": "22:56",
+          "url": "https://www.instagram.com/p/DgJZbCyRHxB",
+          "isPrivate": false
+        },
+        {
+          "id": "cc7f2807-bac0-4490-bfdf-5673fd8266a0",
+          "date": "2026-11-24",
+          "time": "22:51",
+          "url": "https://www.instagram.com/p/DgJY6yixs0T",
+          "isPrivate": false
+        },
+        {
+          "id": "2c593d3f-376a-4726-aff0-f2e1430fa368",
+          "date": "2026-11-24",
+          "time": "22:47",
+          "url": "https://www.instagram.com/p/DgJYcrwRel9",
+          "isPrivate": false
+        },
+        {
+          "id": "b1e89551-93f0-4876-8d3f-9ab886688910",
+          "date": "2026-11-23",
+          "time": "22:39",
+          "url": "https://www.instagram.com/p/DgGyu88x0wi",
+          "isPrivate": false
+        },
+        {
+          "id": "bda59c56-85fc-4fb9-a5f8-da19ed586a91",
+          "date": "2026-11-23",
+          "time": "19:47",
+          "url": "https://www.instagram.com/p/DgGfEcOoJSO",
+          "isPrivate": false
+        },
+        {
+          "id": "22d23f12-2284-4b38-8b40-cf5f9d18f969",
+          "date": "2026-11-23",
+          "time": "16:51",
+          "url": "https://www.instagram.com/p/DgGKw_lBMJI",
+          "isPrivate": false
+        },
+        {
+          "id": "3ac6f3ac-3627-4dc5-b5e2-1c52673f448e",
+          "date": "2026-11-22",
+          "time": "17:42",
+          "url": "https://www.instagram.com/p/DgDr-Sahkyz",
+          "isPrivate": false
+        },
+        {
+          "id": "6a2d48dc-de0e-4fd3-8903-45bc8f0f38f9",
+          "date": "2026-11-22",
+          "time": "17:21",
+          "url": "https://www.instagram.com/p/DgDpjAshDWS",
+          "isPrivate": false
+        },
+        {
+          "id": "8e5548c0-e818-49d4-a506-7874e14f3a84",
+          "date": "2026-11-22",
+          "time": "17:05",
+          "url": "https://www.instagram.com/p/DgDns-uBWFp",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "6781c0fe-3a18-4bfe-bac7-82ba07bc4183",
+      "projectName": "Sfera Macro",
+      "accountId": "4ee966a5-a727-4fef-9675-5613b1ca71ec",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaMacro",
+      "url": "https://www.youtube.com/@SferaMacro",
+      "links": [
+        {
+          "id": "c181b88e-82c6-4dc3-912d-ce7dae188c48",
+          "date": "2026-12-05",
+          "time": "14:32",
+          "url": "https://www.youtube.com/shorts/C9sjbpr9twY",
+          "isPrivate": false
+        },
+        {
+          "id": "7ad1bf42-0286-47e0-9f92-df86902a2d51",
+          "date": "2026-11-21",
+          "time": "10:15",
+          "url": "https://www.youtube.com/watch?v=DcsnGH15c6w",
+          "isPrivate": false
+        },
+        {
+          "id": "0bf1c4a8-5ce8-4183-864c-556b9493e5ed",
+          "date": "2026-11-21",
+          "time": "09:51",
+          "url": "https://www.youtube.com/watch?v=Sh8HtfbYs2Y",
+          "isPrivate": false
+        },
+        {
+          "id": "a5146730-66fa-4fe8-a7be-adabba0473a5",
+          "date": "2026-11-20",
+          "time": "19:59",
+          "url": "https://www.youtube.com/shorts/0STYXlYTaA4",
+          "isPrivate": false
+        },
+        {
+          "id": "ac7f56b1-f20e-4bc2-aed4-5aca8b08b963",
+          "date": "2026-11-20",
+          "time": "18:30",
+          "url": "https://www.youtube.com/watch?v=VpF_bFIVKJw",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "6781c0fe-3a18-4bfe-bac7-82ba07bc4183",
+      "projectName": "Sfera Macro",
+      "accountId": "fc7bfc53-dd98-4f00-ad4f-314b7a1c6da9",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferamacro",
+      "url": "https://tiktok.com/@sferamacro",
+      "links": [
+        {
+          "id": "5653b307-80fa-4a5e-a98e-acfda1360beb",
+          "date": "2026-12-05",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferamacro/video/7715891110551260417",
+          "isPrivate": false
+        },
+        {
+          "id": "aeef1d65-349d-4a41-a97c-2c0ffc0fcb5b",
+          "date": "2026-11-20",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferamacro/video/7710454021944806708",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "6781c0fe-3a18-4bfe-bac7-82ba07bc4183",
+      "projectName": "Sfera Macro",
+      "accountId": "730fe021-6b72-4aaa-8415-58d93331d194",
+      "platform": "x",
+      "label": "X",
+      "handle": "@sferamacro",
+      "url": "https://x.com/sferamacro",
+      "links": [
+        {
+          "id": "02a82e0c-e947-45eb-955b-7bc8bd840390",
+          "date": "2026-12-08",
+          "time": "11:00",
+          "url": "https://x.com/SferaMacro/status/2130301577734844677",
+          "isPrivate": false
+        },
+        {
+          "id": "53b50343-1c87-4203-bbc4-44f00dbcbb0d",
+          "date": "2026-11-26",
+          "time": "22:55",
+          "url": "https://x.com/SferaMacro/status/2126132805256040490",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "6781c0fe-3a18-4bfe-bac7-82ba07bc4183",
+      "projectName": "Sfera Macro",
+      "accountId": "6b05cb91-55fb-4ab4-9aed-a7d6c073dd3b",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferamacro",
+      "url": "https://instagram.com/sferamacro",
+      "links": [
+        {
+          "id": "ab6ccdd6-220c-4053-a375-6c3e4c3a867e",
+          "date": "2026-12-05",
+          "time": "15:34",
+          "url": "https://www.instagram.com/p/Dgk7p_PPDix",
+          "isPrivate": false
+        },
+        {
+          "id": "f711ed84-4007-45b6-b9a4-cf3f9394a36d",
+          "date": "2026-11-22",
+          "time": "16:58",
+          "url": "https://www.instagram.com/p/DgDmzM7PinM",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "2d5d03d0-6c3d-4396-8102-adf01824a5b6",
+      "projectName": "Sfera Nitida",
+      "accountId": "702e6c61-0540-4c6f-befa-425cf3eabfa3",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaNitida",
+      "url": "https://youtube.com/@SferaNitida",
+      "links": [
+        {
+          "id": "244e6e65-f8f6-4de1-b680-7ac4fa6d6cc9",
+          "date": "2026-12-12",
+          "time": "17:30",
+          "url": "https://youtube.com/shorts/gXr_kI2HplI",
+          "isPrivate": false
+        },
+        {
+          "id": "f898f64f-e7c1-4c28-8fe8-8679743e14cc",
+          "date": "2026-12-12",
+          "time": "14:30",
+          "url": "https://youtube.com/shorts/TDfcJvbM_-w",
+          "isPrivate": false
+        },
+        {
+          "id": "c9a02881-2591-400a-a62d-c1b9f1885dc9",
+          "date": "2026-12-11",
+          "time": "10:23",
+          "url": "https://youtube.com/shorts/9tr-o682W8Q",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "2d5d03d0-6c3d-4396-8102-adf01824a5b6",
+      "projectName": "Sfera Nitida",
+      "accountId": "5f03c6d0-5462-409e-b1cc-041e6c5f4f05",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferanitida",
+      "url": "https://tiktok.com/@sferanitida",
+      "links": [
+        {
+          "id": "bc3be28e-8c4e-4848-bd6b-8eb1153f5dbe",
+          "date": "2026-12-12",
+          "time": "22:40",
+          "url": "https://www.tiktok.com/@sferanitida/video/7718596708199877908",
+          "isPrivate": false
+        },
+        {
+          "id": "de20d1a5-bbf6-47b5-9a1d-096ae16dfe23",
+          "date": "2026-12-12",
+          "time": "22:22",
+          "url": "https://www.tiktok.com/@sferanitida/video/7718592404340641044",
+          "isPrivate": false
+        },
+        {
+          "id": "19dabdf9-aca1-497f-be85-0aec8ece3351",
+          "date": "2026-12-11",
+          "time": "16:52",
+          "url": "https://www.tiktok.com/@sferanitida/video/7718136514584104213",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "2d5d03d0-6c3d-4396-8102-adf01824a5b6",
+      "projectName": "Sfera Nitida",
+      "accountId": "2ab912d7-0386-4582-bf84-9e3bf39633c0",
+      "platform": "x",
+      "label": "X",
+      "handle": "@sferanitida",
+      "url": "https://x.com/sferanitida",
+      "links": []
+    },
+    {
+      "projectId": "2d5d03d0-6c3d-4396-8102-adf01824a5b6",
+      "projectName": "Sfera Nitida",
+      "accountId": "d4480dc1-5e4f-45e0-aaf1-614de98a66c0",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferanitida",
+      "url": "https://instagram.com/sferanitida",
+      "links": [
+        {
+          "id": "79b8cc05-c3eb-469f-806f-507b21b1d946",
+          "date": "2026-12-12",
+          "time": "22:30",
+          "url": "https://www.instagram.com/p/Dg3sZKWThqU",
+          "isPrivate": false
+        },
+        {
+          "id": "7d2dda09-0394-4b7c-9221-524b626933d2",
+          "date": "2026-12-12",
+          "time": "22:17",
+          "url": "https://www.instagram.com/p/Dg3rS3FTnOP",
+          "isPrivate": false
+        },
+        {
+          "id": "872e2b3d-c859-4c4d-969f-591a53584379",
+          "date": "2026-12-11",
+          "time": "16:47",
+          "url": "https://www.instagram.com/p/Dg0g0oByr1c",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "5a47d79b-54da-441e-b533-f1395a854f8c",
+      "projectName": "Sfera Notturna",
+      "accountId": "44a427da-fdd5-464f-bf16-6d4aadbc7273",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaNotturna",
+      "url": "https://www.youtube.com/@SferaNotturna",
+      "links": [
+        {
+          "id": "2ea3efb5-60ca-4b73-a5b9-cafe0ab0c657",
+          "date": "2026-12-02",
+          "time": "18:30",
+          "url": "https://www.youtube.com/watch?v=efTtr5r7Z84",
+          "isPrivate": false
+        },
+        {
+          "id": "6f5debf1-4dd5-4a70-9076-00406e118e24",
+          "date": "2026-11-26",
+          "time": "15:49",
+          "url": "https://www.youtube.com/shorts/f7uH65XJ1p8",
+          "isPrivate": false
+        },
+        {
+          "id": "ed312dac-d50f-48f1-a205-af9e20f4cc99",
+          "date": "2026-11-24",
+          "time": "15:43",
+          "url": "https://www.youtube.com/shorts/_GQAzf0CFuk",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "5a47d79b-54da-441e-b533-f1395a854f8c",
+      "projectName": "Sfera Notturna",
+      "accountId": "19df00c7-1423-4d97-96d0-393871f9aee6",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferanotturna",
+      "url": "https://www.tiktok.com/@sferanotturna",
+      "links": [
+        {
+          "id": "4b3c65ed-f50e-4318-bcc5-8c431c09846d",
+          "date": "2026-11-26",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferanotturna/video/7712578595364850996",
+          "isPrivate": false
+        },
+        {
+          "id": "72dc4972-d80c-410f-8492-18e6e7d2332f",
+          "date": "2026-11-24",
+          "time": null,
+          "url": "https://www.tiktok.com/@sferanotturna/video/7711912385090473236",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "5a47d79b-54da-441e-b533-f1395a854f8c",
+      "projectName": "Sfera Notturna",
+      "accountId": "b75ba6d2-d1b9-44d4-b128-c9719e8cc75f",
+      "platform": "x",
+      "label": "X",
+      "handle": "@sferanotturna",
+      "url": "https://x.com/sferanotturna",
+      "links": [
+        {
+          "id": "b1398ae9-b29c-4e49-9c8d-5f968ce4a811",
+          "date": "2026-12-05",
+          "time": "12:43",
+          "url": "https://x.com/SferaNotturna/status/2129240267148374193",
+          "isPrivate": false
+        },
+        {
+          "id": "f024d5e2-df9c-417c-a147-3e1419993577",
+          "date": "2026-11-26",
+          "time": "16:44",
+          "url": "https://x.com/SferaNotturna/status/2126039493241122936",
+          "isPrivate": false
+        },
+        {
+          "id": "2891b4e5-94e6-44ec-8c10-a6932fbedbb0",
+          "date": "2026-11-26",
+          "time": "16:43",
+          "url": "https://x.com/SferaNotturna/status/2126039238676471882",
+          "isPrivate": false
+        },
+        {
+          "id": "be4b941f-3e3f-4385-b0e8-1187cf60fcf4",
+          "date": "2026-11-26",
+          "time": "10:12",
+          "url": "https://x.com/SferaNotturna/status/2125940719361696130",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "5a47d79b-54da-441e-b533-f1395a854f8c",
+      "projectName": "Sfera Notturna",
+      "accountId": "f18786f9-4835-4218-b4b8-144e7d0553f9",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferanotturna",
+      "url": "http://instagram.com/sferanotturna",
+      "links": [
+        {
+          "id": "34a1fc2f-dea8-40ad-9c8c-a0c7717753e2",
+          "date": "2026-11-26",
+          "time": "17:17",
+          "url": "https://www.instagram.com/p/DgN8PezOdgd",
+          "isPrivate": false
+        },
+        {
+          "id": "78565df7-c8c5-4838-8b57-d8c5015cad00",
+          "date": "2026-11-24",
+          "time": "02:13",
+          "url": "https://www.instagram.com/p/DgJwC91hoz9",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "9ab9e76c-dc99-43cb-a448-639d353b2af7",
+      "projectName": "Sfera Pratica",
+      "accountId": "ab53a282-cf44-4a5d-b33a-4474a373bf6d",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferapratica",
+      "url": "https://tiktok.com/@sferapratica",
+      "links": []
+    },
+    {
+      "projectId": "9ab9e76c-dc99-43cb-a448-639d353b2af7",
+      "projectName": "Sfera Pratica",
+      "accountId": "c09ad572-f7d2-4c99-8e1b-e6b0f876ef10",
+      "platform": "x",
+      "label": "X",
+      "handle": "@sferapratica",
+      "url": "https://x.com/sferapratica",
+      "links": []
+    },
+    {
+      "projectId": "9ab9e76c-dc99-43cb-a448-639d353b2af7",
+      "projectName": "Sfera Pratica",
+      "accountId": "5162e8d4-1cf7-4b23-9543-0e5e1658961b",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferapratica",
+      "url": "https://instagram.com/sferapratica",
+      "links": []
+    },
+    {
+      "projectId": "9ab9e76c-dc99-43cb-a448-639d353b2af7",
+      "projectName": "Sfera Pratica",
+      "accountId": "5c1a15a2-1c6d-4d67-87be-18c5d62e9981",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaPratica",
+      "url": "https://youtube.com/@SferaPratica",
+      "links": []
+    },
+    {
+      "projectId": "e9731a99-0080-4006-9699-0e7c81efafe6",
+      "projectName": "Sfera7",
+      "accountId": "143fb817-f2c3-471e-a7bb-16e5672a0a0b",
+      "platform": "youtube",
+      "label": "YouTube",
+      "handle": "@SferaSette",
+      "url": "https://youtube.com/@SferaSette",
+      "links": [
+        {
+          "id": "d77eccde-b9a3-41a3-afd5-418696d63c26",
+          "date": "2026-12-10",
+          "time": "17:00",
+          "url": "https://www.youtube.com/shorts/kFrEk9JUjig",
+          "isPrivate": false
+        },
+        {
+          "id": "d972fd67-6e1a-41c7-8b9a-938d322602b3",
+          "date": "2026-12-10",
+          "time": "13:43",
+          "url": "https://www.youtube.com/shorts/F10_v6Kl2lM",
+          "isPrivate": false
+        },
+        {
+          "id": "1f28abf3-965a-42c8-a84c-20ae76100450",
+          "date": "2026-12-10",
+          "time": "13:30",
+          "url": "https://www.youtube.com/shorts/g0AddY3VvJs",
+          "isPrivate": true
+        }
+      ]
+    },
+    {
+      "projectId": "e9731a99-0080-4006-9699-0e7c81efafe6",
+      "projectName": "Sfera7",
+      "accountId": "534c8c5d-7596-460f-b471-8cd382b15e69",
+      "platform": "tiktok",
+      "label": "TikTok",
+      "handle": "@sferasette",
+      "url": "https://www.tiktok.com/@sferasette",
+      "links": [
+        {
+          "id": "c3f188e0-a8e9-4245-a721-968bfb91b46f",
+          "date": "2026-12-11",
+          "time": "10:15",
+          "url": "https://www.tiktok.com/@sferasette/video/7718033882079153429",
+          "isPrivate": false
+        },
+        {
+          "id": "9ea2d52d-266b-43b6-af81-1f838b5bcb2e",
+          "date": "2026-12-11",
+          "time": "10:00",
+          "url": "https://www.tiktok.com/@sferasette/video/7718030533061659925",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "e9731a99-0080-4006-9699-0e7c81efafe6",
+      "projectName": "Sfera7",
+      "accountId": "e50681e6-aa0f-449c-bf72-7273d698a0b0",
+      "platform": "x",
+      "label": "X",
+      "handle": "@sferasette",
+      "url": "https://x.com/sferasette",
+      "links": [
+        {
+          "id": "8d8326c8-b02a-4912-9a88-779ddea525cf",
+          "date": "2026-12-11",
+          "time": "10:16",
+          "url": "https://x.com/SferaSette/status/2131377646491635874",
+          "isPrivate": false
+        },
+        {
+          "id": "7d75b8e0-1ccb-4da8-9d65-eb5a61606d1b",
+          "date": "2026-12-11",
+          "time": "10:04",
+          "url": "https://x.com/SferaSette/status/2131374599031935379",
+          "isPrivate": false
+        }
+      ]
+    },
+    {
+      "projectId": "e9731a99-0080-4006-9699-0e7c81efafe6",
+      "projectName": "Sfera7",
+      "accountId": "8351e421-4e24-4044-ba0c-b093d549bb33",
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "@sferasette",
+      "url": "https://instagram.com/sferasette",
+      "links": [
+        {
+          "id": "73651d27-6d8d-4c1b-bc1a-5ce23ae6b6c7",
+          "date": "2026-12-11",
+          "time": "10:09",
+          "url": "https://www.instagram.com/p/DgzzLMxR1Gq",
+          "isPrivate": false
+        },
+        {
+          "id": "48de9292-a612-4f5d-9efe-ba0e82e7619e",
+          "date": "2026-12-11",
+          "time": "09:55",
+          "url": "https://www.instagram.com/p/DgzxrzUxm4s",
+          "isPrivate": false
+        }
+      ]
+    }
+  ]
+}

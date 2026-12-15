@@ -1,9 +1,11 @@
+import type { CSSProperties } from "react";
 import { Instagram, Music2, Youtube } from "lucide-react";
 import type { PlatformId } from "@/lib/ecosystem";
 
 type IconProps = {
   size?: number;
   className?: string;
+  style?: CSSProperties;
 };
 
 function XIcon({ size = 20, className }: IconProps) {
@@ -32,7 +34,8 @@ export function PlatformIcon({
   platform,
   size = 20,
   className,
+  style,
 }: IconProps & { platform: PlatformId }) {
   const Icon = ICONS[platform];
-  return <Icon size={size} className={className} aria-hidden="true" />;
+  return <Icon size={size} className={className} style={style} aria-hidden="true" />;
 }

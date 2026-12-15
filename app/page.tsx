@@ -3,6 +3,7 @@ import { ChannelMatrix } from "@/components/channel-matrix";
 import { Hero } from "@/components/hero";
 import { Manifesto } from "@/components/manifesto";
 import { MarqueeBand } from "@/components/marquee-band";
+import { PlatformGateway } from "@/components/platform-gateway";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
@@ -22,6 +23,7 @@ export default function Home() {
         <Manifesto />
         <BrandExplorer />
         <ChannelMatrix />
+        <PlatformGateway />
         <SiteFooter />
       </main>
     </>

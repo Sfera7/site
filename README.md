@@ -1,9 +1,10 @@
 # Sfera7 — site do ecossistema
 
-Página única que apresenta o núcleo **Sfera7** e suas sete marcas, com foco em
-economia, tecnologia, cultura, jogos, música, humor e produtos. Publicada no
-GitHub Pages em `https://sfera7.github.io/site/`, seguindo a mesma base de
-estrutura do projeto [Hoddzer](../hoddzer).
+Site do ecossistema **Sfera7**: uma página inicial e quatro páginas de
+plataforma (`/youtube`, `/instagram`, `/tiktok` e `/x`) com as publicações das
+contas que começam com Sfera. Publicado no GitHub Pages em
+`https://sfera7.github.io/site/`, seguindo a mesma base de estrutura do projeto
+[Hoddzer](../hoddzer).
 
 ## Rodando localmente
 
@@ -24,10 +25,15 @@ npm run typecheck  # tsc --noEmit
 
 ```
 app/
-├── page.tsx             ← composição da página única
+├── page.tsx             ← composição da página inicial
+├── youtube/page.tsx     ← página de publicações do YouTube
+├── instagram/page.tsx   ← página de publicações do Instagram
+├── tiktok/page.tsx      ← página de publicações do TikTok
+├── x/page.tsx           ← página de publicações do X
 ├── layout.tsx           ← metadata/SEO + Open Graph
 ├── globals.css          ← Tailwind + efeitos (grid, noise, marquee)
 public/
+├── data/links.json      ← EDITE AQUI: exportação do cadastro de links
 ├── assets/cover.webp    ← capa usada no hero (versão otimizada)
 ├── assets/cover.png     ← original da capa
 ├── assets/cover-share.png ← preview de compartilhamento (1200x630)
@@ -41,10 +47,15 @@ components/
 ├── brand-explorer.tsx   ← seletor interativo das 10 marcas
 ├── video-widget.tsx     ← embed de vídeo do YouTube (quando houver)
 ├── channel-matrix.tsx   ← matriz marca × plataforma
+├── platform-page.tsx    ← layout compartilhado das 4 páginas de plataforma
+├── platform-nav.tsx     ← seletor de plataformas (header/footer/páginas)
+├── platform-gateway.tsx ← chamada para as 4 páginas na home
+├── publication-card.tsx ← card com embed ou link de cada publicação
 ├── site-header.tsx / site-footer.tsx
 ├── brand-logo.tsx / platform-icon.tsx
 lib/
 ├── ecosystem.ts         ← EDITE AQUI: marcas, descrições e contas
+├── publications.ts      ← lê/filtra/parseia public/data/links.json
 ├── site.ts              ← nome, URL base e helper de assets
 └── cn.ts                ← helper de classes
 .github/workflows/deploy.yml
@@ -57,17 +68,35 @@ Tudo está em `lib/ecosystem.ts`. Cada marca tem `name`, `category`, `tagline`,
 plataformas `youtube`, `instagram`, `tiktok` e `x`. Ao alterar essa lista, as
 métricas do hero e a matriz de canais são recalculadas automaticamente.
 
+## Páginas por plataforma
+
+As rotas `/youtube`, `/instagram`, `/tiktok` e `/x` mostram as contas e as
+publicações de todas as marcas cujo nome começa com **Sfera** (10 marcas).
+Os dados vêm de `public/data/links.json`, exportado pelo cadastro de links;
+`lib/publications.ts` filtra, ordena por data e converte as URLs para embeds.
+Para atualizar o conteúdo, substitua/re gere o JSON e publique novamente — o
+build é estático (`output: export`), não há busca em runtime.
+
 ### Embeds / widgets
 
-- **YouTube**: `featuredVideoId` em `lib/ecosystem.ts` embute o vídeo em destaque
-  da marca via `youtube-nocookie.com` (lazy loading). Se o canal ainda não tiver
-  vídeo público, o painel mostra um fallback com link para o canal.
-- **X**: o X descontinuou os embeds de timeline (o endpoint retorna 429), então
-  os perfis são exibidos como links diretos — não há mais widget quebrado.
-- **TikTok / Instagram**: o embed exige a URL de um post específico (ou token,
-  no caso do Instagram). Para adicionar, inclua um campo opcional em `Brand`
-  com a URL e renderize o embed oficial em `brand-explorer.tsx`. Os links dos
-  perfis já estão na matriz.
+- **YouTube**: URLs de `watch` e `shorts` viram iframes via
+  `youtube-nocookie.com` (lazy loading).
+- **TikTok**: URLs `/video/<id>` usam o player oficial
+  (`tiktok.com/player/v1/<id>`), mas **carregado sob demanda**: cada card
+  começa com uma capa própria e o iframe só é montado quando a pessoa clica
+  em "Assistir". Isso evita o limite de embeds por domínio do TikTok (que
+  causa "Access Denied" / "Unable to load player" quando muitos iframes são
+  carregados de uma vez). Se o player falhar, há botão para abrir o original.
+- **Instagram**: posts/reels viram iframes do embed oficial. Posts que não
+  permitem incorporação mostram a área do player vazia; o link "Abrir original"
+  está sempre disponível no card.
+- **X**: o X descontinuou os embeds públicos de posts, então cada publicação
+  aparece como card com link direto para o status. O texto de cada tweet é
+  buscado no build via `publish.twitter.com/oembed` e salvo em
+  `lib/x-posts.generated.json` — rode `node scripts/fetch-x-posts.mjs` sempre
+  que `public/data/links.json` for atualizado para manter os cards distintos.
+- **Home**: `featuredVideoId` em `lib/ecosystem.ts` continua embutindo um vídeo
+  em destaque no seletor de marcas.
 
 ## GitHub Pages
 
