@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-15T14:04:15.840Z",
+  "exportedAt": "2026-12-17T11:10:59.320Z",
   "platforms": [
     "youtube",
     "instagram",
@@ -136,6 +136,13 @@
       "handle": "@SferaComica",
       "url": "https://www.youtube.com/@SferaComica",
       "links": [
+        {
+          "id": "4563d4d5-5e6c-4818-99dd-146e7db6fece",
+          "date": "2026-12-16",
+          "time": "18:45",
+          "url": "https://www.youtube.com/watch?v=JWBXciTZvbw",
+          "isPrivate": false
+        },
         {
           "id": "1a3742a0-b7cb-41fc-a89a-1d82641b76c8",
           "date": "2026-12-13",
@@ -635,6 +642,27 @@
       "url": "https://x.com/SferaComica",
       "links": [
         {
+          "id": "f457a4c1-2ecb-4e63-8f67-2526a52804b7",
+          "date": "2026-12-16",
+          "time": "10:08",
+          "url": "https://x.com/SferaComica/status/2133187469466096120",
+          "isPrivate": false
+        },
+        {
+          "id": "3f8424f9-1a54-4211-a03f-b08f792fa789",
+          "date": "2026-12-16",
+          "time": "10:07",
+          "url": "https://x.com/SferaComica/status/2133187280198054104",
+          "isPrivate": false
+        },
+        {
+          "id": "629e8bf1-c0e8-411c-a62e-3e44cd58c773",
+          "date": "2026-12-16",
+          "time": "10:07",
+          "url": "https://x.com/SferaComica/status/2133187175583805543",
+          "isPrivate": false
+        },
+        {
           "id": "b1a312a3-b70a-43aa-b778-8b45a9ac1182",
           "date": "2026-12-08",
           "time": "10:59",
@@ -1047,56 +1075,56 @@
         {
           "id": "998e4e7b-cbb2-4f73-87e3-599889aa0ae1",
           "date": "2026-11-30",
-          "time": null,
+          "time": "20:18",
           "url": "https://www.instagram.com/p/DgYkNcsx1oJ",
           "isPrivate": false
         },
         {
           "id": "fdb0e270-73bb-47cb-88ee-25de2d750ec0",
           "date": "2026-11-30",
-          "time": null,
+          "time": "20:13",
           "url": "https://www.instagram.com/p/DgYjq0Cxh0X",
-          "isPrivate": false
-        },
-        {
-          "id": "e6f73fa7-101c-4254-878c-f84536a9c4bd",
-          "date": "2026-11-29",
-          "time": null,
-          "url": "https://www.instagram.com/p/DgVH8UERsbG",
           "isPrivate": false
         },
         {
           "id": "f9d4ec91-e003-4564-8fb0-6c462829ae22",
           "date": "2026-11-29",
-          "time": null,
+          "time": "12:30",
           "url": "https://www.instagram.com/p/DgVJ1VRRCkD",
           "isPrivate": false
         },
         {
           "id": "7bfb8301-d344-4a0e-952a-6e66c0319ee2",
           "date": "2026-11-29",
-          "time": null,
+          "time": "12:23",
           "url": "https://www.instagram.com/p/DgVJBGxxIr9",
+          "isPrivate": false
+        },
+        {
+          "id": "e6f73fa7-101c-4254-878c-f84536a9c4bd",
+          "date": "2026-11-29",
+          "time": "12:14",
+          "url": "https://www.instagram.com/p/DgVH8UERsbG",
           "isPrivate": false
         },
         {
           "id": "38b09a10-4e91-4bac-ac44-14b3700f26d0",
           "date": "2026-11-27",
-          "time": null,
+          "time": "13:05",
           "url": "https://www.instagram.com/p/DgQEKgrRErr",
           "isPrivate": false
         },
         {
           "id": "fc9aa168-f46e-4eda-8fda-535074d6db8e",
           "date": "2026-11-27",
-          "time": null,
+          "time": "12:55",
           "url": "https://www.instagram.com/p/DgQDC6ix-Wo",
           "isPrivate": false
         },
         {
           "id": "460989df-aeef-456d-b0a3-54929631fc85",
           "date": "2026-11-26",
-          "time": null,
+          "time": "18:32",
           "url": "https://www.instagram.com/p/DgOEz7aBGJ6",
           "isPrivate": false
         }
@@ -1111,6 +1139,13 @@
       "handle": "@sferaepica",
       "url": "https://x.com/sferaepica",
       "links": [
+        {
+          "id": "d55b5cb3-7871-43d4-bda0-741f279683a8",
+          "date": "2026-12-16",
+          "time": "10:12",
+          "url": "https://x.com/SferaEpica/status/2133188469862154447",
+          "isPrivate": false
+        },
         {
           "id": "3e437c7d-ae3c-4875-9522-61f6968dced2",
           "date": "2026-12-09",
@@ -1203,7 +1238,22 @@
       "label": "X",
       "handle": "@sferalogica",
       "url": "https://x.com/sferalogica",
-      "links": []
+      "links": [
+        {
+          "id": "7f84ac67-702d-4aad-a823-fc02ccec1044",
+          "date": "2026-12-16",
+          "time": "10:04",
+          "url": "https://x.com/SferaLogica/status/2133186395795538398",
+          "isPrivate": false
+        },
+        {
+          "id": "68757834-965b-4c77-a3b4-af556402ed0b",
+          "date": "2026-12-16",
+          "time": "10:03",
+          "url": "https://x.com/SferaLogica/status/2133186267428933890",
+          "isPrivate": false
+        }
+      ]
     },
     {
       "projectId": "fbedba80-92ea-4db7-a9f9-f506508dd45d",
@@ -1214,6 +1264,13 @@
       "handle": "@sferalogica",
       "url": "https://tiktok.com/@sferalogica",
       "links": [
+        {
+          "id": "95b5218b-b886-4b46-8522-6bb15537f2eb",
+          "date": "2026-12-16",
+          "time": "09:45",
+          "url": "https://www.tiktok.com/@sferalogica/video/7719881319378996501",
+          "isPrivate": false
+        },
         {
           "id": "3970e3d7-b39c-46da-b6a7-167411c501d6",
           "date": "2026-12-11",
@@ -1232,6 +1289,13 @@
       "handle": "@sferalogica",
       "url": "https://instagram.com/sferalogica",
       "links": [
+        {
+          "id": "1c313b94-badb-4608-9dcf-5708380205c5",
+          "date": "2026-12-16",
+          "time": "09:45",
+          "url": "https://www.instagram.com/p/DhAoiFShGVq",
+          "isPrivate": false
+        },
         {
           "id": "d16d6356-6ca8-44f9-b7a5-97d37500dedb",
           "date": "2026-12-11",
@@ -1833,6 +1897,20 @@
       "url": "https://youtube.com/@SferaNitida",
       "links": [
         {
+          "id": "5d958f25-13bd-4395-b289-08b4d6abe528",
+          "date": "2026-12-15",
+          "time": "17:35",
+          "url": "https://youtube.com/shorts/yDfbvhzYIqo",
+          "isPrivate": false
+        },
+        {
+          "id": "0f6d7b60-49eb-4b9e-a1db-adfb46a02694",
+          "date": "2026-12-15",
+          "time": "15:36",
+          "url": "https://youtube.com/shorts/ZvpnJHksCCQ",
+          "isPrivate": false
+        },
+        {
           "id": "244e6e65-f8f6-4de1-b680-7ac4fa6d6cc9",
           "date": "2026-12-12",
           "time": "17:30",
@@ -1865,6 +1943,20 @@
       "url": "https://tiktok.com/@sferanitida",
       "links": [
         {
+          "id": "bd01e489-efb6-4548-b458-ff4aa8eef319",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "url": "https://www.tiktok.com/@sferanitida/video/7719885566589897990",
+          "isPrivate": false
+        },
+        {
+          "id": "691a3e93-cf26-4df3-9818-0af30cb6f8ba",
+          "date": "2026-12-16",
+          "time": "09:53",
+          "url": "https://www.tiktok.com/@sferanitida/video/7719883733360200980",
+          "isPrivate": false
+        },
+        {
           "id": "bc3be28e-8c4e-4848-bd6b-8eb1153f5dbe",
           "date": "2026-12-12",
           "time": "22:40",
@@ -1895,7 +1987,43 @@
       "label": "X",
       "handle": "@sferanitida",
       "url": "https://x.com/sferanitida",
-      "links": []
+      "links": [
+        {
+          "id": "4bec1bc4-ca61-4992-a801-a668d5221403",
+          "date": "2026-12-16",
+          "time": "10:16",
+          "url": "https://x.com/SferaNitida/status/2133189591326654753",
+          "isPrivate": false
+        },
+        {
+          "id": "f02cdc5f-0a17-4893-99f1-6f43a8d29542",
+          "date": "2026-12-16",
+          "time": "10:16",
+          "url": "https://x.com/SferaNitida/status/2133189483013009501",
+          "isPrivate": false
+        },
+        {
+          "id": "abf82339-35a0-4025-9469-37273fee6c2a",
+          "date": "2026-12-16",
+          "time": "10:15",
+          "url": "https://x.com/SferaNitida/status/2133189356823228460",
+          "isPrivate": false
+        },
+        {
+          "id": "a31647ef-e479-473d-836c-80bb49ab6ca4",
+          "date": "2026-12-16",
+          "time": "10:15",
+          "url": "https://x.com/SferaNitida/status/2133189241358176499",
+          "isPrivate": false
+        },
+        {
+          "id": "49bdff1e-b3ae-4da9-8f0d-c70ddb2f18fd",
+          "date": "2026-12-16",
+          "time": "10:14",
+          "url": "https://x.com/SferaNitida/status/2133189141617582233",
+          "isPrivate": false
+        }
+      ]
     },
     {
       "projectId": "2d5d03d0-6c3d-4396-8102-adf01824a5b6",
@@ -1906,6 +2034,20 @@
       "handle": "@sferanitida",
       "url": "https://instagram.com/sferanitida",
       "links": [
+        {
+          "id": "6ded6466-d984-4c95-806b-270494dcef5b",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "url": "https://www.instagram.com/p/DhAqB5tuQO9",
+          "isPrivate": false
+        },
+        {
+          "id": "4392b00f-2205-4976-8a5c-914562e72865",
+          "date": "2026-12-16",
+          "time": "09:53",
+          "url": "https://www.instagram.com/p/DhApSVEOCB2",
+          "isPrivate": false
+        },
         {
           "id": "79b8cc05-c3eb-469f-806f-507b21b1d946",
           "date": "2026-12-12",
@@ -1939,6 +2081,13 @@
       "url": "https://www.youtube.com/@SferaNotturna",
       "links": [
         {
+          "id": "c8909652-88c5-4991-9fd4-5cc9cbdfa82a",
+          "date": "2026-12-16",
+          "time": "09:28",
+          "url": "https://youtube.com/shorts/7buxQ1a4uJE",
+          "isPrivate": false
+        },
+        {
           "id": "2ea3efb5-60ca-4b73-a5b9-cafe0ab0c657",
           "date": "2026-12-02",
           "time": "18:30",
@@ -1970,6 +2119,13 @@
       "handle": "@sferanotturna",
       "url": "https://www.tiktok.com/@sferanotturna",
       "links": [
+        {
+          "id": "6bbff560-9c14-4011-b26a-ed7dc2815816",
+          "date": "2026-12-16",
+          "time": "10:29",
+          "url": "https://www.tiktok.com/@sferanotturna/video/7719892486864522517",
+          "isPrivate": false
+        },
         {
           "id": "4b3c65ed-f50e-4318-bcc5-8c431c09846d",
           "date": "2026-11-26",
@@ -2034,6 +2190,13 @@
       "handle": "@sferanotturna",
       "url": "http://instagram.com/sferanotturna",
       "links": [
+        {
+          "id": "e7d578a1-b1ea-48b4-b6aa-ef8f1bf4516a",
+          "date": "2026-12-16",
+          "time": "10:29",
+          "url": "https://www.instagram.com/p/DhAtVv0uelb",
+          "isPrivate": false
+        },
         {
           "id": "34a1fc2f-dea8-40ad-9c8c-a0c7717753e2",
           "date": "2026-11-26",
