@@ -291,6 +291,40 @@ export const brands: Brand[] = [
     ],
   },
   {
+    slug: "sfera-mista",
+    name: "Sfera Mista",
+    category: "Variedades",
+    tagline:
+      "Desafios, reações, dinâmicas em grupo e resenhas rápidas com ritmo alto. Cortes afiados e compilados para quem quer entretenimento direto.",
+    description:
+      "O Sfera Mista reúne desafios, reações, quadros colaborativos e momentos de resenha em um ritmo ágil e sem enrolação. Pensado para alternar cortes de até 3 minutos com compilados e especiais de 8 minutos ou mais, o canal conecta dinâmicas de grupo, tendências e conversas que mantêm a atenção do começo ao fim.",
+    themes: ["Desafios", "Reações", "Dinâmicas em Grupo", "Variedades e Cortes"],
+    logo: "/assets/logos/webp/sfera-mista.webp",
+    accent: "#00E5FF",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaMista",
+        href: "https://www.youtube.com/@SferaMista",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferamista",
+        href: "https://www.instagram.com/sferamista",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferamista",
+        href: "https://www.tiktok.com/@sferamista",
+      },
+      {
+        platform: "x",
+        handle: "@sferamista",
+        href: "https://x.com/SferaMista",
+      },
+    ],
+  },
+  {
     slug: "sfera-nitida",
     name: "Sfera Nitida",
     category: "Saúde & Bem-estar",
@@ -403,6 +437,40 @@ export const brands: Brand[] = [
       },
     ],
   },
+  {
+    slug: "sfera-rara",
+    name: "Sfera Rara",
+    category: "Dossiês",
+    tagline:
+      "Dossiês completos sobre ícones, marcas, invenções e fenômenos culturais. Tudo o que importa para entender a história real de um tema.",
+    description:
+      "O Sfera Rara mergulha em pesquisas aprofundadas para entregar o panorama completo de figuras marcantes, empresas, criações, programas de TV e assuntos raros de interesse amplo. Em vez de recortes soltos ou enigmas isolados, cada edição organiza linha do tempo, bastidores, contexto e legado em um formato direto e enciclopédico.",
+    themes: ["Dossiês Completos", "Biografias e Ícones", "Marcas e Invenções", "Cultura e Memória"],
+    logo: "/assets/logos/webp/sfera-rara.webp",
+    accent: "#D4AF37",
+    accounts: [
+      {
+        platform: "youtube",
+        handle: "@SferaRara",
+        href: "https://www.youtube.com/@SferaRara",
+      },
+      {
+        platform: "instagram",
+        handle: "@sferarara",
+        href: "https://www.instagram.com/sferarara",
+      },
+      {
+        platform: "tiktok",
+        handle: "@sferarara",
+        href: "https://www.tiktok.com/@sferarara",
+      },
+      {
+        platform: "x",
+        handle: "@sferarara",
+        href: "https://x.com/SferaRara",
+      },
+    ],
+  }
 ];
 
 export const TOTAL_BRANDS = brands.length;
